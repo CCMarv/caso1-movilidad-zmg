@@ -232,6 +232,7 @@ Cada tarjeta se documenta así:
 - **Depende de**: F2-02, F3-02, F5-02
 - **Entregable**: archivo final de dependencias
 - **Criterio de salida**: el flujo completo puede reproducirse con dependencias fijadas.
+ - **Estado**: COMPLETADO
 
 ## Mapa de arranque para trabajo colaborativo
 
