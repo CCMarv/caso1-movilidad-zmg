@@ -81,18 +81,21 @@ Cada tarjeta se documenta así:
 - **Depende de**: F1-03
 - **Entregable**: árbol de carpetas `caso1_movilidad_zmg/`
 - **Criterio de salida**: existen rutas separadas para crudo, curado, notebooks, src, docs, outputs y Power BI.
+- **Estado**: COMPLETADO
 
 ### F2-02 · Implementar `src/clean.py` — pipeline de wrangling
 - **Tipo**: PROGRAMACIÓN
 - **Depende de**: F2-01
 - **Entregable**: script de limpieza y materialización curada
 - **Criterio de salida**: se genera la tabla de hechos y el esquema estrella curado.
+- **Estado**: COMPLETADO
 
 ### F2-03 · Implementar `src/kpi.py` — cálculo de KPIs
 - **Tipo**: PROGRAMACIÓN
 - **Depende de**: F2-02
 - **Entregable**: funciones de KPI reutilizables
 - **Criterio de salida**: los agregados clave pueden reproducirse desde la tabla curada.
+- **Estado**: COMPLETADO
 
 ### F2-04 · Ejecutar notebook `01_wrangling.ipynb` y validar salidas parquet
 - **Tipo**: VALIDACIÓN
