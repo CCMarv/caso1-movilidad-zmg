@@ -33,9 +33,9 @@ Estado real actual de cada tarjeta según los artefactos presentes en el reposit
 | 5 | F5-01 | Completada | `data/geo/zmg_municipios.geojson` fue generado y versionado como capa geográfica para la ZMG del caso. |
 | 5 | F5-02 | Completada | `scripts/run_geo.py` exporta `outputs/figuras_eda/05_mapa_zmg.png` con capa geográfica y puntos de incidentes. |
 | 5 | F5-03 | En progreso | `powerbi/visual_geo_interactivo.md` define integración coropleta + puntos; pendiente implementación en `.pbix`. |
-| 6 | F6-01 | Pendiente | No existe estructura de reporte (`00` al `07`) en docs. |
-| 6 | F6-02 | Pendiente | No hay anotaciones preatencionales registradas. |
-| 6 | F6-03 | Pendiente | No existe checklist final de cierre. |
+| 6 | F6-01 | Completada | `docs/reporte_final/` ya contiene la estructura `00` a `07` del reporte técnico-narrativo. |
+| 6 | F6-02 | En progreso | `powerbi/anotaciones_preatencionales.md` ya define las anotaciones; pendiente aplicarlas en el `.pbix`. |
+| 6 | F6-03 | Completada | `docs/checklist_cierre_12_criterios.md` audita 12 criterios y documenta explícitamente pendientes manuales. |
 | 6 | F6-04 | Completada | `requirements.txt` existe y fija las dependencias principales del flujo. |
 
 ## Convención estricta
