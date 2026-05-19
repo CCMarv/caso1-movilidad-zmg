@@ -30,9 +30,9 @@ Estado real actual de cada tarjeta según los artefactos presentes en el reposit
 | 4 | F4-07 | En progreso | `powerbi/pagina_2_patrones_operativos.md` define el diseño; pendiente implementación visual en `.pbix`. |
 | 4 | F4-08 | En progreso | `powerbi/pagina_3_recomendacion.md` define el diseño; pendiente implementación visual en `.pbix`. |
 | 4 | F4-09 | Completada | `powerbi/checklist_data_ink_lie_factor.md` registra checklist de auditoría visual y de sesgo. |
-| 5 | F5-01 | Pendiente | `data/geo/` está vacío. |
-| 5 | F5-02 | Pendiente | No hay mapa estático Python ni archivo geográfico exportado. |
-| 5 | F5-03 | Pendiente | No existe visual geográfico interactivo en Power BI. |
+| 5 | F5-01 | Completada | `data/geo/zmg_municipios.geojson` fue generado y versionado como capa geográfica para la ZMG del caso. |
+| 5 | F5-02 | Completada | `scripts/run_geo.py` exporta `outputs/figuras_eda/05_mapa_zmg.png` con capa geográfica y puntos de incidentes. |
+| 5 | F5-03 | En progreso | `powerbi/visual_geo_interactivo.md` define integración coropleta + puntos; pendiente implementación en `.pbix`. |
 | 6 | F6-01 | Pendiente | No existe estructura de reporte (`00` al `07`) en docs. |
 | 6 | F6-02 | Pendiente | No hay anotaciones preatencionales registradas. |
 | 6 | F6-03 | Pendiente | No existe checklist final de cierre. |
