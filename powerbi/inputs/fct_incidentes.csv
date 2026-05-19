@@ -1,0 +1,501 @@
+id_reporte,fecha,hora_int,zona,tipo_incidente,severidad,retraso_min,latitud,longitud,clima,estado,fuente
+1,2026-04-05,0,Tlaquepaque,Señaletica erronea,Alta,99,20.63867,-103.304805,Nublado,Resuelto,Policia
+2,2026-04-09,0,Tonala,Bache,Alta,34,20.640218,-103.255799,Soleado,No resuelto,Reporte ciudadano
+3,2026-04-11,0,Zapopan,Transporte publico detenido,Media,74,20.721587,-103.361455,Soleado,Resuelto,Gobierno
+4,2026-04-14,0,Zapopan,Obra en vialidad,Baja,52,20.684161,-103.339672,Nublado,No resuelto,Policia
+5,2026-04-12,0,Tlaquepaque,Semaforo descompuesto,Alta,57,20.624621,-103.292802,Soleado,En proceso,Reporte ciudadano
+6,2026-04-15,0,Zapopan,Manifestacion,Media,32,20.642762,-103.367429,Soleado,En proceso,CFE
+7,2026-04-28,0,Tonala,Inundacion,Media,33,20.676059,-103.354894,Soleado,En proceso,Proteccion civil
+8,2026-04-04,0,Tlaquepaque,Congestion por evento,Alta,85,20.615712,-103.394834,Nublado,En proceso,CFE
+9,2026-04-23,0,Tlaquepaque,Inundacion,Alta,17,20.627454,-103.349261,Lluvia,En proceso,Proteccion civil
+10,2026-04-11,0,Centro,Manifestacion,Alta,111,20.612914,-103.375141,Lluvia,Resuelto,Reporte ciudadano
+11,2026-04-22,0,Tonala,Señaletica erronea,Alta,34,20.730417,-103.367958,Lluvia,No resuelto,Policia
+12,2026-04-21,0,Tonala,Señaletica erronea,Alta,11,20.646721,-103.31842,Nublado,No resuelto,Proteccion civil
+13,2026-04-13,0,Zapopan,Accidente,Baja,118,20.62616,-103.300918,Nublado,No resuelto,Policia
+14,2026-04-18,0,Zapopan,Obra en vialidad,Media,79,20.632936,-103.283962,Lluvia,No resuelto,CFE
+15,2026-04-24,0,Tonala,Transporte publico detenido,Media,20,20.748637,-103.282588,Soleado,No resuelto,Reporte ciudadano
+16,2026-04-01,0,Centro,Obra en vialidad,Baja,24,20.617689,-103.341913,Lluvia,Resuelto,Gobierno
+17,2026-04-23,0,Tlaquepaque,Manifestacion,Alta,13,20.633083,-103.350309,Lluvia,No resuelto,CFE
+18,2026-04-09,0,Zapopan,Transporte publico detenido,Alta,116,20.618824,-103.27118,Lluvia,En proceso,Proteccion civil
+19,2026-04-01,0,Centro,Semaforo descompuesto,Media,89,20.653606,-103.266614,Lluvia,No resuelto,CFE
+20,2026-04-28,0,Tlaquepaque,Semaforo descompuesto,Alta,55,20.677681,-103.357977,Lluvia,No resuelto,CFE
+21,2026-04-24,0,Tonala,Señaletica erronea,Alta,54,20.640595,-103.258893,Nublado,Resuelto,Gobierno
+22,2026-04-04,0,Tlaquepaque,Bache,Baja,44,20.692238,-103.274672,Lluvia,Resuelto,Gobierno
+23,2026-04-22,0,Zapopan,Congestion por evento,Media,82,20.693134,-103.381967,Soleado,Resuelto,Gobierno
+24,2026-04-11,0,Centro,Obra en vialidad,Baja,51,20.624694,-103.361483,Soleado,En proceso,Proteccion civil
+25,2026-04-19,0,Tonala,Manifestacion,Baja,13,20.692105,-103.31755,Nublado,No resuelto,Proteccion civil
+26,2026-04-10,0,Zapopan,Inundacion,Alta,7,20.634664,-103.306741,Nublado,Resuelto,Reporte ciudadano
+27,2026-04-22,0,Tonala,Semaforo descompuesto,Alta,10,20.623841,-103.293775,Soleado,Resuelto,CFE
+28,2026-04-30,0,Centro,Bache,Media,36,20.657704,-103.264456,Soleado,En proceso,Policia
+29,2026-04-05,0,Centro,Manifestacion,Media,89,20.643609,-103.353564,Lluvia,Resuelto,Gobierno
+30,2026-04-21,0,Tonala,Inundacion,Media,17,20.718125,-103.342664,Lluvia,En proceso,Policia
+31,2026-04-26,0,Tonala,Obra en vialidad,Alta,61,20.607419,-103.337989,Nublado,En proceso,App movilidad
+32,2026-04-16,0,Tonala,Manifestacion,Baja,101,20.636651,-103.270031,Nublado,No resuelto,CFE
+33,2026-04-28,0,Zapopan,Congestion por evento,Baja,67,20.673223,-103.310978,Lluvia,No resuelto,Gobierno
+34,2026-04-07,0,Centro,Bache,Baja,56,20.629869,-103.315809,Lluvia,Resuelto,Gobierno
+35,2026-04-08,0,Tonala,Manifestacion,Media,69,20.627737,-103.280185,Lluvia,No resuelto,Proteccion civil
+36,2026-04-18,0,Tlaquepaque,Accidente,Alta,119,20.663641,-103.285637,Lluvia,En proceso,Gobierno
+37,2026-04-09,0,Centro,Congestion por evento,Alta,18,20.69761,-103.289262,Soleado,En proceso,Gobierno
+38,2026-04-24,0,Centro,Vehiculo descompuesto,Baja,52,20.625183,-103.334098,Soleado,Resuelto,Gobierno
+39,2026-04-10,0,Tonala,Vehiculo descompuesto,Baja,116,20.73036,-103.321949,Lluvia,No resuelto,Proteccion civil
+40,2026-04-28,0,Tonala,Congestion por evento,Media,63,20.717027,-103.356889,Soleado,En proceso,App movilidad
+41,2026-04-04,0,Centro,Señaletica erronea,Alta,95,20.680243,-103.293863,Soleado,Resuelto,Gobierno
+42,2026-04-14,0,Centro,Señaletica erronea,Baja,54,20.652553,-103.350021,Soleado,Resuelto,Policia
+43,2026-04-21,0,Zapopan,Señaletica erronea,Media,103,20.709367,-103.323588,Nublado,No resuelto,App movilidad
+44,2026-04-13,0,Tonala,Señaletica erronea,Alta,43,20.622782,-103.309493,Soleado,Resuelto,Policia
+45,2026-04-20,0,Tlaquepaque,Transporte publico detenido,Media,11,20.634077,-103.293759,Lluvia,Resuelto,Gobierno
+46,2026-04-16,0,Zapopan,Vehiculo descompuesto,Alta,32,20.680039,-103.342636,Nublado,No resuelto,CFE
+47,2026-04-07,0,Centro,Semaforo descompuesto,Alta,101,20.716913,-103.296453,Soleado,En proceso,Gobierno
+48,2026-04-28,0,Tonala,Transporte publico detenido,Alta,49,20.724835,-103.287121,Lluvia,En proceso,Reporte ciudadano
+49,2026-04-22,0,Tonala,Señaletica erronea,Baja,31,20.605334,-103.26392,Lluvia,En proceso,Reporte ciudadano
+50,2026-04-14,0,Tlaquepaque,Congestion por evento,Media,115,20.6293,-103.285194,Nublado,No resuelto,Proteccion civil
+51,2026-04-02,0,Centro,Accidente,Alta,13,20.643834,-103.343464,Soleado,En proceso,CFE
+52,2026-04-09,0,Tonala,Señaletica erronea,Baja,77,20.695715,-103.382161,Nublado,En proceso,Reporte ciudadano
+53,2026-04-03,0,Tonala,Señaletica erronea,Baja,16,20.613438,-103.341005,Lluvia,En proceso,Gobierno
+54,2026-04-16,0,Tlaquepaque,Vehiculo descompuesto,Baja,91,20.633116,-103.39823,Lluvia,Resuelto,Policia
+55,2026-04-04,0,Tonala,Congestion por evento,Media,10,20.63561,-103.37555,Lluvia,En proceso,Reporte ciudadano
+56,2026-04-27,0,Tonala,Transporte publico detenido,Alta,38,20.685264,-103.381354,Nublado,Resuelto,Gobierno
+57,2026-04-15,0,Tonala,Congestion por evento,Media,11,20.70778,-103.380306,Nublado,En proceso,Reporte ciudadano
+58,2026-04-24,0,Tonala,Inundacion,Baja,90,20.643947,-103.264464,Lluvia,Resuelto,App movilidad
+59,2026-04-21,0,Centro,Transporte publico detenido,Media,11,20.736688,-103.362516,Soleado,No resuelto,Reporte ciudadano
+60,2026-04-05,0,Tlaquepaque,Transporte publico detenido,Media,25,20.697195,-103.28299,Soleado,Resuelto,CFE
+61,2026-04-09,0,Tonala,Congestion por evento,Alta,17,20.667216,-103.317901,Lluvia,En proceso,Gobierno
+62,2026-04-17,0,Tonala,Vehiculo descompuesto,Alta,41,20.710721,-103.373777,Nublado,No resuelto,Proteccion civil
+63,2026-04-02,0,Tonala,Congestion por evento,Media,65,20.667378,-103.300542,Nublado,No resuelto,CFE
+64,2026-04-07,0,Tlaquepaque,Vehiculo descompuesto,Media,76,20.611344,-103.325727,Nublado,Resuelto,Gobierno
+65,2026-04-28,0,Centro,Manifestacion,Media,98,20.643275,-103.286292,Nublado,Resuelto,CFE
+66,2026-04-24,0,Zapopan,Obra en vialidad,Baja,32,20.69837,-103.32456,Nublado,En proceso,Policia
+67,2026-04-24,0,Zapopan,Bache,Media,18,20.717299,-103.351771,Lluvia,Resuelto,Policia
+68,2026-04-04,0,Centro,Obra en vialidad,Baja,13,20.647999,-103.309405,Lluvia,Resuelto,Gobierno
+69,2026-04-24,0,Centro,Señaletica erronea,Baja,68,20.734634,-103.335273,Nublado,En proceso,Policia
+70,2026-04-13,0,Centro,Accidente,Media,50,20.633919,-103.288977,Nublado,Resuelto,App movilidad
+71,2026-04-26,0,Zapopan,Vehiculo descompuesto,Baja,29,20.622605,-103.326913,Lluvia,Resuelto,App movilidad
+72,2026-04-22,0,Tlaquepaque,Semaforo descompuesto,Baja,81,20.635709,-103.390618,Soleado,Resuelto,Policia
+73,2026-04-15,0,Tonala,Inundacion,Media,64,20.666815,-103.314682,Nublado,Resuelto,Gobierno
+74,2026-04-17,0,Tonala,Señaletica erronea,Media,96,20.695881,-103.361961,Nublado,En proceso,Reporte ciudadano
+75,2026-04-05,0,Zapopan,Bache,Baja,6,20.611674,-103.347455,Soleado,En proceso,CFE
+76,2026-04-17,0,Centro,Congestion por evento,Baja,19,20.60839,-103.318795,Soleado,No resuelto,Gobierno
+77,2026-04-01,0,Centro,Congestion por evento,Baja,29,20.69247,-103.251229,Lluvia,No resuelto,Policia
+78,2026-04-20,0,Tonala,Manifestacion,Baja,30,20.687431,-103.323867,Nublado,No resuelto,Reporte ciudadano
+79,2026-04-06,0,Tonala,Señaletica erronea,Baja,24,20.628767,-103.318267,Nublado,No resuelto,Reporte ciudadano
+80,2026-04-19,0,Tonala,Vehiculo descompuesto,Baja,109,20.653755,-103.389066,Lluvia,No resuelto,Reporte ciudadano
+81,2026-04-29,0,Centro,Accidente,Media,68,20.710017,-103.322834,Lluvia,Resuelto,CFE
+82,2026-04-23,0,Centro,Obra en vialidad,Alta,13,20.663921,-103.28072,Soleado,Resuelto,App movilidad
+83,2026-04-27,0,Zapopan,Accidente,Alta,82,20.623193,-103.360368,Nublado,No resuelto,Policia
+84,2026-04-14,0,Zapopan,Obra en vialidad,Media,5,20.603021,-103.314612,Lluvia,Resuelto,App movilidad
+85,2026-04-05,0,Tonala,Transporte publico detenido,Media,28,20.691986,-103.268863,Lluvia,No resuelto,Policia
+86,2026-04-14,0,Zapopan,Señaletica erronea,Media,80,20.7439,-103.268358,Soleado,Resuelto,Policia
+87,2026-04-17,0,Tonala,Transporte publico detenido,Baja,112,20.683252,-103.385682,Soleado,Resuelto,Gobierno
+88,2026-04-12,0,Tlaquepaque,Inundacion,Media,102,20.676354,-103.256303,Soleado,En proceso,CFE
+89,2026-04-19,0,Tonala,Bache,Baja,23,20.654585,-103.285957,Nublado,Resuelto,Policia
+90,2026-04-11,0,Tonala,Señaletica erronea,Media,36,20.638181,-103.343276,Lluvia,No resuelto,Proteccion civil
+91,2026-04-09,0,Zapopan,Bache,Baja,77,20.608077,-103.327461,Lluvia,En proceso,Proteccion civil
+92,2026-04-16,0,Zapopan,Congestion por evento,Baja,36,20.668439,-103.377768,Soleado,No resuelto,Reporte ciudadano
+93,2026-04-11,0,Zapopan,Señaletica erronea,Alta,31,20.607976,-103.364533,Nublado,No resuelto,Gobierno
+94,2026-04-10,0,Centro,Semaforo descompuesto,Baja,57,20.601002,-103.254643,Lluvia,No resuelto,CFE
+95,2026-04-15,0,Centro,Vehiculo descompuesto,Baja,9,20.65691,-103.378612,Soleado,Resuelto,Reporte ciudadano
+96,2026-04-24,0,Tonala,Vehiculo descompuesto,Alta,75,20.661708,-103.355179,Lluvia,Resuelto,Reporte ciudadano
+97,2026-04-16,0,Tlaquepaque,Semaforo descompuesto,Baja,119,20.677977,-103.281724,Nublado,No resuelto,App movilidad
+98,2026-04-21,0,Centro,Señaletica erronea,Media,107,20.613771,-103.358331,Lluvia,No resuelto,CFE
+99,2026-04-17,0,Tlaquepaque,Manifestacion,Media,83,20.611305,-103.376947,Soleado,En proceso,CFE
+100,2026-04-01,0,Centro,Accidente,Alta,5,20.656747,-103.371709,Soleado,En proceso,Reporte ciudadano
+101,2026-04-23,0,Zapopan,Transporte publico detenido,Media,79,20.724313,-103.302875,Lluvia,Resuelto,Gobierno
+102,2026-04-15,0,Tlaquepaque,Accidente,Alta,29,20.608707,-103.354778,Nublado,No resuelto,Gobierno
+103,2026-04-18,0,Centro,Inundacion,Media,25,20.641347,-103.2651,Nublado,Resuelto,Reporte ciudadano
+104,2026-04-02,0,Centro,Señaletica erronea,Media,28,20.742656,-103.369863,Soleado,No resuelto,Policia
+105,2026-04-03,0,Zapopan,Manifestacion,Alta,112,20.719195,-103.299774,Soleado,En proceso,App movilidad
+106,2026-04-20,0,Tonala,Señaletica erronea,Baja,27,20.722762,-103.325239,Lluvia,En proceso,Proteccion civil
+107,2026-04-18,0,Tlaquepaque,Vehiculo descompuesto,Baja,106,20.668022,-103.269027,Nublado,No resuelto,Gobierno
+108,2026-04-27,0,Zapopan,Bache,Alta,8,20.69219,-103.278802,Soleado,En proceso,Gobierno
+109,2026-04-12,0,Zapopan,Señaletica erronea,Alta,51,20.681583,-103.318068,Nublado,Resuelto,Proteccion civil
+110,2026-04-17,0,Zapopan,Inundacion,Alta,84,20.610705,-103.34026,Soleado,No resuelto,Policia
+111,2026-04-08,0,Zapopan,Semaforo descompuesto,Alta,87,20.741226,-103.25501,Nublado,En proceso,Gobierno
+112,2026-04-29,0,Centro,Bache,Baja,20,20.692095,-103.358621,Nublado,No resuelto,Gobierno
+113,2026-04-23,0,Zapopan,Semaforo descompuesto,Media,81,20.721863,-103.343036,Lluvia,En proceso,CFE
+114,2026-04-03,0,Zapopan,Señaletica erronea,Baja,82,20.718838,-103.278814,Soleado,Resuelto,Gobierno
+115,2026-04-09,0,Zapopan,Transporte publico detenido,Media,52,20.720837,-103.25361,Soleado,No resuelto,CFE
+116,2026-04-27,0,Tonala,Inundacion,Baja,105,20.624911,-103.358493,Nublado,Resuelto,CFE
+117,2026-04-04,0,Zapopan,Obra en vialidad,Alta,16,20.71148,-103.311649,Nublado,En proceso,App movilidad
+118,2026-04-01,0,Centro,Inundacion,Media,78,20.61941,-103.37259,Soleado,Resuelto,App movilidad
+119,2026-04-20,0,Centro,Vehiculo descompuesto,Media,74,20.611981,-103.289595,Nublado,No resuelto,Reporte ciudadano
+120,2026-04-06,0,Zapopan,Señaletica erronea,Baja,103,20.699999,-103.360834,Lluvia,Resuelto,Policia
+121,2026-04-29,0,Tonala,Semaforo descompuesto,Alta,109,20.710496,-103.276885,Lluvia,No resuelto,Reporte ciudadano
+122,2026-04-28,0,Tlaquepaque,Bache,Alta,6,20.747179,-103.306294,Soleado,En proceso,Policia
+123,2026-04-15,0,Tonala,Bache,Media,69,20.695871,-103.269537,Lluvia,No resuelto,Reporte ciudadano
+124,2026-04-02,0,Zapopan,Congestion por evento,Media,43,20.639805,-103.379051,Lluvia,Resuelto,Reporte ciudadano
+125,2026-04-03,0,Tlaquepaque,Transporte publico detenido,Baja,52,20.638795,-103.281505,Lluvia,Resuelto,Proteccion civil
+126,2026-04-09,0,Centro,Señaletica erronea,Alta,82,20.659738,-103.252427,Nublado,En proceso,Reporte ciudadano
+127,2026-04-01,0,Zapopan,Manifestacion,Baja,105,20.630694,-103.390659,Soleado,No resuelto,CFE
+128,2026-04-20,0,Centro,Congestion por evento,Alta,94,20.715625,-103.28993,Soleado,No resuelto,Proteccion civil
+129,2026-04-10,0,Zapopan,Bache,Alta,100,20.729879,-103.369294,Lluvia,No resuelto,Proteccion civil
+130,2026-04-21,0,Tonala,Vehiculo descompuesto,Baja,83,20.725784,-103.280244,Soleado,En proceso,Policia
+131,2026-04-05,0,Tonala,Bache,Media,116,20.697554,-103.250447,Lluvia,No resuelto,Proteccion civil
+132,2026-04-03,0,Centro,Semaforo descompuesto,Alta,57,20.658187,-103.265836,Nublado,Resuelto,Policia
+133,2026-04-12,0,Zapopan,Señaletica erronea,Alta,56,20.683654,-103.308248,Lluvia,Resuelto,Reporte ciudadano
+134,2026-04-17,0,Zapopan,Obra en vialidad,Baja,14,20.693911,-103.381706,Lluvia,No resuelto,Proteccion civil
+135,2026-04-20,0,Centro,Inundacion,Baja,91,20.610009,-103.373656,Soleado,En proceso,Reporte ciudadano
+136,2026-04-11,0,Zapopan,Inundacion,Alta,63,20.635912,-103.357605,Soleado,No resuelto,Proteccion civil
+137,2026-04-09,0,Tonala,Vehiculo descompuesto,Baja,23,20.742803,-103.377314,Soleado,No resuelto,CFE
+138,2026-04-22,0,Zapopan,Bache,Media,70,20.607058,-103.384549,Lluvia,No resuelto,Reporte ciudadano
+139,2026-04-23,0,Zapopan,Vehiculo descompuesto,Baja,104,20.6804,-103.314857,Lluvia,En proceso,Reporte ciudadano
+140,2026-04-07,0,Tonala,Bache,Media,69,20.745811,-103.256861,Lluvia,No resuelto,Proteccion civil
+141,2026-04-29,0,Centro,Accidente,Media,100,20.741352,-103.393791,Soleado,No resuelto,Policia
+142,2026-04-28,0,Centro,Señaletica erronea,Media,96,20.657299,-103.29447,Lluvia,Resuelto,CFE
+143,2026-04-17,0,Tlaquepaque,Transporte publico detenido,Baja,95,20.63635,-103.381942,Nublado,En proceso,Gobierno
+144,2026-04-09,0,Tonala,Inundacion,Baja,63,20.679044,-103.370947,Lluvia,En proceso,App movilidad
+145,2026-04-07,0,Centro,Obra en vialidad,Alta,92,20.627139,-103.30742,Soleado,En proceso,App movilidad
+146,2026-04-19,0,Tlaquepaque,Obra en vialidad,Alta,22,20.702359,-103.390473,Soleado,Resuelto,App movilidad
+147,2026-04-15,0,Centro,Transporte publico detenido,Alta,99,20.711428,-103.386098,Nublado,En proceso,Gobierno
+148,2026-04-08,0,Zapopan,Manifestacion,Media,47,20.727261,-103.360411,Soleado,En proceso,Gobierno
+149,2026-04-02,0,Centro,Bache,Media,74,20.689972,-103.271768,Lluvia,No resuelto,App movilidad
+150,2026-04-09,0,Tonala,Manifestacion,Alta,106,20.618259,-103.313581,Soleado,No resuelto,App movilidad
+151,2026-04-01,0,Tlaquepaque,Bache,Baja,43,20.703258,-103.300502,Lluvia,Resuelto,Reporte ciudadano
+152,2026-04-14,0,Centro,Semaforo descompuesto,Media,96,20.676038,-103.377336,Soleado,No resuelto,App movilidad
+153,2026-04-06,0,Zapopan,Bache,Alta,39,20.623027,-103.347943,Lluvia,En proceso,Reporte ciudadano
+154,2026-04-29,0,Tonala,Accidente,Alta,93,20.601681,-103.387275,Soleado,No resuelto,Proteccion civil
+155,2026-04-27,0,Zapopan,Transporte publico detenido,Baja,87,20.630841,-103.289083,Nublado,Resuelto,Gobierno
+156,2026-04-08,0,Tonala,Vehiculo descompuesto,Baja,19,20.612173,-103.32336,Soleado,No resuelto,Policia
+157,2026-04-17,0,Centro,Congestion por evento,Baja,109,20.604003,-103.39125,Soleado,Resuelto,Policia
+158,2026-04-19,0,Tlaquepaque,Semaforo descompuesto,Alta,42,20.725942,-103.321783,Soleado,Resuelto,Reporte ciudadano
+159,2026-04-24,0,Centro,Semaforo descompuesto,Baja,80,20.746936,-103.320791,Nublado,En proceso,Reporte ciudadano
+160,2026-04-21,0,Tlaquepaque,Semaforo descompuesto,Media,75,20.605229,-103.398185,Nublado,En proceso,Policia
+161,2026-04-01,0,Zapopan,Inundacion,Baja,76,20.65401,-103.373688,Lluvia,En proceso,Policia
+162,2026-04-13,0,Tonala,Congestion por evento,Baja,74,20.658021,-103.29015,Soleado,No resuelto,Reporte ciudadano
+163,2026-04-21,0,Zapopan,Inundacion,Alta,42,20.667443,-103.326329,Lluvia,Resuelto,Reporte ciudadano
+164,2026-04-18,0,Zapopan,Congestion por evento,Baja,109,20.713591,-103.389897,Soleado,Resuelto,Reporte ciudadano
+165,2026-04-21,0,Zapopan,Vehiculo descompuesto,Alta,105,20.73967,-103.315758,Lluvia,Resuelto,Policia
+166,2026-04-23,0,Tonala,Obra en vialidad,Alta,77,20.736207,-103.371383,Nublado,En proceso,CFE
+167,2026-04-02,0,Tlaquepaque,Accidente,Baja,17,20.737921,-103.36802,Lluvia,En proceso,Gobierno
+168,2026-04-10,0,Tonala,Inundacion,Media,78,20.649065,-103.340321,Soleado,No resuelto,Gobierno
+169,2026-04-06,0,Tonala,Semaforo descompuesto,Alta,33,20.748784,-103.26923,Soleado,En proceso,Proteccion civil
+170,2026-04-06,0,Tlaquepaque,Inundacion,Alta,81,20.713305,-103.266685,Soleado,En proceso,CFE
+171,2026-04-27,0,Centro,Bache,Baja,68,20.627282,-103.297393,Lluvia,Resuelto,Policia
+172,2026-04-08,0,Zapopan,Accidente,Alta,90,20.662427,-103.335546,Lluvia,En proceso,Gobierno
+173,2026-04-17,0,Zapopan,Transporte publico detenido,Media,25,20.664543,-103.304739,Lluvia,Resuelto,CFE
+174,2026-04-05,0,Tonala,Semaforo descompuesto,Baja,25,20.67834,-103.2918,Nublado,No resuelto,Policia
+175,2026-04-24,0,Tonala,Inundacion,Baja,33,20.692333,-103.303052,Lluvia,Resuelto,CFE
+176,2026-04-21,0,Tonala,Inundacion,Media,90,20.665484,-103.296013,Lluvia,No resuelto,App movilidad
+177,2026-04-12,0,Centro,Vehiculo descompuesto,Alta,77,20.646875,-103.280381,Lluvia,En proceso,Gobierno
+178,2026-04-23,0,Centro,Transporte publico detenido,Alta,16,20.671348,-103.313839,Soleado,Resuelto,Policia
+179,2026-04-22,0,Zapopan,Accidente,Alta,100,20.625956,-103.286896,Soleado,Resuelto,Policia
+180,2026-04-27,0,Zapopan,Transporte publico detenido,Alta,116,20.71536,-103.29491,Soleado,No resuelto,Proteccion civil
+181,2026-04-04,0,Tonala,Congestion por evento,Baja,109,20.64942,-103.339143,Nublado,No resuelto,CFE
+182,2026-04-26,0,Zapopan,Inundacion,Media,89,20.692889,-103.297908,Soleado,No resuelto,Gobierno
+183,2026-04-15,0,Tonala,Obra en vialidad,Alta,95,20.64113,-103.27777,Lluvia,En proceso,CFE
+184,2026-04-17,0,Tonala,Transporte publico detenido,Baja,8,20.647004,-103.333421,Lluvia,No resuelto,Policia
+185,2026-04-05,0,Centro,Transporte publico detenido,Media,37,20.696907,-103.36403,Nublado,No resuelto,Policia
+186,2026-04-12,0,Tlaquepaque,Accidente,Baja,82,20.690399,-103.316042,Nublado,No resuelto,App movilidad
+187,2026-04-12,0,Tlaquepaque,Congestion por evento,Baja,29,20.747149,-103.393935,Nublado,No resuelto,Gobierno
+188,2026-04-08,0,Zapopan,Inundacion,Media,106,20.638244,-103.374896,Nublado,No resuelto,Proteccion civil
+189,2026-04-06,0,Zapopan,Inundacion,Baja,7,20.721108,-103.330073,Nublado,En proceso,Reporte ciudadano
+190,2026-04-02,0,Zapopan,Inundacion,Baja,20,20.697582,-103.359938,Lluvia,En proceso,Reporte ciudadano
+191,2026-04-18,0,Tlaquepaque,Semaforo descompuesto,Alta,101,20.624844,-103.277517,Soleado,En proceso,App movilidad
+192,2026-04-04,0,Tlaquepaque,Congestion por evento,Alta,77,20.698448,-103.257698,Nublado,No resuelto,App movilidad
+193,2026-04-10,0,Centro,Accidente,Alta,72,20.660532,-103.258444,Nublado,Resuelto,CFE
+194,2026-04-12,0,Tonala,Inundacion,Media,5,20.667702,-103.337547,Soleado,En proceso,Proteccion civil
+195,2026-04-10,0,Centro,Semaforo descompuesto,Alta,14,20.618192,-103.396894,Nublado,No resuelto,Policia
+196,2026-04-22,0,Tonala,Transporte publico detenido,Alta,82,20.724807,-103.334154,Nublado,No resuelto,Gobierno
+197,2026-04-03,0,Centro,Obra en vialidad,Media,66,20.720316,-103.330823,Nublado,En proceso,Policia
+198,2026-04-19,0,Tlaquepaque,Señaletica erronea,Media,32,20.742086,-103.321321,Lluvia,Resuelto,CFE
+199,2026-04-23,0,Centro,Accidente,Alta,77,20.629676,-103.352113,Nublado,No resuelto,Proteccion civil
+200,2026-04-29,0,Centro,Obra en vialidad,Baja,15,20.70952,-103.359922,Soleado,Resuelto,CFE
+201,2026-04-17,0,Zapopan,Manifestacion,Baja,5,20.663308,-103.273973,Lluvia,En proceso,CFE
+202,2026-04-09,0,Zapopan,Accidente,Alta,117,20.653035,-103.325245,Nublado,En proceso,Policia
+203,2026-04-23,0,Tonala,Manifestacion,Media,10,20.702387,-103.383094,Nublado,En proceso,App movilidad
+204,2026-04-07,0,Tonala,Transporte publico detenido,Media,76,20.600716,-103.277314,Soleado,En proceso,App movilidad
+205,2026-04-07,0,Centro,Semaforo descompuesto,Alta,23,20.687709,-103.370888,Soleado,No resuelto,Gobierno
+206,2026-04-09,0,Tlaquepaque,Semaforo descompuesto,Baja,120,20.71069,-103.314414,Lluvia,No resuelto,CFE
+207,2026-04-22,0,Centro,Congestion por evento,Baja,113,20.681534,-103.258244,Lluvia,Resuelto,Gobierno
+208,2026-04-25,0,Centro,Manifestacion,Alta,86,20.736031,-103.256492,Soleado,Resuelto,Proteccion civil
+209,2026-04-12,0,Tlaquepaque,Inundacion,Media,22,20.725722,-103.299157,Soleado,No resuelto,Gobierno
+210,2026-04-12,0,Tonala,Obra en vialidad,Baja,45,20.713469,-103.257426,Lluvia,En proceso,App movilidad
+211,2026-04-16,0,Tonala,Bache,Baja,66,20.645119,-103.334733,Nublado,No resuelto,Proteccion civil
+212,2026-04-19,0,Tlaquepaque,Vehiculo descompuesto,Baja,68,20.665881,-103.313999,Soleado,Resuelto,Policia
+213,2026-04-14,0,Tlaquepaque,Bache,Alta,52,20.658436,-103.285788,Nublado,Resuelto,CFE
+214,2026-04-05,0,Zapopan,Obra en vialidad,Alta,73,20.739944,-103.380324,Lluvia,Resuelto,Reporte ciudadano
+215,2026-04-26,0,Centro,Accidente,Baja,103,20.620856,-103.30531,Soleado,En proceso,Reporte ciudadano
+216,2026-04-01,0,Centro,Semaforo descompuesto,Baja,81,20.637499,-103.278924,Nublado,No resuelto,App movilidad
+217,2026-04-02,0,Tlaquepaque,Accidente,Baja,43,20.70488,-103.396782,Soleado,No resuelto,Gobierno
+218,2026-04-05,0,Zapopan,Transporte publico detenido,Alta,87,20.725096,-103.297708,Soleado,No resuelto,Reporte ciudadano
+219,2026-04-15,0,Centro,Congestion por evento,Baja,25,20.67072,-103.288433,Soleado,En proceso,Policia
+220,2026-04-30,0,Tonala,Manifestacion,Baja,42,20.615023,-103.3668,Lluvia,En proceso,CFE
+221,2026-04-04,0,Centro,Accidente,Baja,5,20.679522,-103.381901,Soleado,No resuelto,Gobierno
+222,2026-04-27,0,Centro,Inundacion,Media,96,20.739603,-103.282413,Soleado,Resuelto,Gobierno
+223,2026-04-18,0,Tonala,Obra en vialidad,Media,67,20.638495,-103.280501,Lluvia,No resuelto,Proteccion civil
+224,2026-04-30,0,Zapopan,Manifestacion,Alta,55,20.681276,-103.352776,Nublado,Resuelto,Gobierno
+225,2026-04-28,0,Zapopan,Señaletica erronea,Alta,47,20.691533,-103.376551,Soleado,En proceso,Proteccion civil
+226,2026-04-30,0,Tonala,Accidente,Media,51,20.744137,-103.305724,Soleado,Resuelto,App movilidad
+227,2026-04-16,0,Centro,Transporte publico detenido,Alta,59,20.628309,-103.351086,Nublado,Resuelto,Proteccion civil
+228,2026-04-26,0,Tlaquepaque,Semaforo descompuesto,Baja,118,20.626064,-103.296575,Lluvia,Resuelto,Reporte ciudadano
+229,2026-04-01,0,Tonala,Transporte publico detenido,Media,77,20.734746,-103.344097,Nublado,En proceso,Policia
+230,2026-04-19,0,Centro,Congestion por evento,Alta,107,20.744901,-103.379455,Nublado,Resuelto,Proteccion civil
+231,2026-04-30,0,Tlaquepaque,Semaforo descompuesto,Media,39,20.688725,-103.250532,Lluvia,Resuelto,Reporte ciudadano
+232,2026-04-23,0,Centro,Semaforo descompuesto,Media,55,20.71297,-103.283487,Nublado,Resuelto,CFE
+233,2026-04-28,0,Tlaquepaque,Congestion por evento,Alta,88,20.675165,-103.376973,Lluvia,En proceso,CFE
+234,2026-04-28,0,Centro,Bache,Baja,30,20.676311,-103.31797,Lluvia,No resuelto,Gobierno
+235,2026-04-23,0,Tonala,Bache,Media,107,20.626382,-103.360382,Soleado,En proceso,Proteccion civil
+236,2026-04-21,0,Zapopan,Congestion por evento,Alta,92,20.73261,-103.382144,Lluvia,Resuelto,Policia
+237,2026-04-05,0,Tlaquepaque,Semaforo descompuesto,Alta,32,20.670697,-103.265518,Lluvia,En proceso,CFE
+238,2026-04-16,0,Zapopan,Inundacion,Alta,13,20.716313,-103.332882,Nublado,En proceso,App movilidad
+239,2026-04-29,0,Tlaquepaque,Congestion por evento,Media,118,20.671881,-103.250189,Nublado,En proceso,Policia
+240,2026-04-19,0,Centro,Señaletica erronea,Alta,15,20.602314,-103.336006,Lluvia,No resuelto,App movilidad
+241,2026-04-06,0,Tonala,Vehiculo descompuesto,Alta,50,20.613251,-103.254848,Soleado,No resuelto,CFE
+242,2026-04-07,0,Tonala,Inundacion,Baja,9,20.627088,-103.341995,Soleado,En proceso,CFE
+243,2026-04-08,0,Tonala,Accidente,Media,101,20.624799,-103.274158,Lluvia,En proceso,CFE
+244,2026-04-28,0,Tlaquepaque,Accidente,Baja,38,20.629234,-103.37417,Lluvia,Resuelto,Proteccion civil
+245,2026-04-27,0,Centro,Congestion por evento,Media,73,20.689161,-103.368168,Lluvia,No resuelto,CFE
+246,2026-04-09,0,Tlaquepaque,Vehiculo descompuesto,Baja,31,20.734374,-103.361493,Nublado,En proceso,Proteccion civil
+247,2026-04-27,0,Tlaquepaque,Señaletica erronea,Alta,112,20.746486,-103.328954,Soleado,Resuelto,Policia
+248,2026-04-14,0,Tonala,Transporte publico detenido,Media,56,20.67389,-103.329935,Soleado,No resuelto,App movilidad
+249,2026-04-19,0,Tonala,Bache,Alta,95,20.739703,-103.34253,Lluvia,No resuelto,Gobierno
+250,2026-04-24,0,Tlaquepaque,Bache,Alta,21,20.745472,-103.33168,Soleado,No resuelto,Policia
+251,2026-04-22,0,Tonala,Señaletica erronea,Media,46,20.665687,-103.298875,Lluvia,Resuelto,App movilidad
+252,2026-04-11,0,Centro,Manifestacion,Alta,40,20.725825,-103.250979,Lluvia,Resuelto,Reporte ciudadano
+253,2026-04-12,0,Centro,Manifestacion,Alta,99,20.692408,-103.259911,Lluvia,En proceso,App movilidad
+254,2026-04-11,0,Zapopan,Obra en vialidad,Baja,46,20.747255,-103.387172,Soleado,En proceso,App movilidad
+255,2026-04-01,0,Centro,Manifestacion,Media,78,20.644452,-103.379547,Soleado,Resuelto,Reporte ciudadano
+256,2026-04-10,0,Tonala,Vehiculo descompuesto,Baja,63,20.713968,-103.277586,Lluvia,Resuelto,Proteccion civil
+257,2026-04-07,0,Zapopan,Obra en vialidad,Alta,15,20.691165,-103.346442,Nublado,En proceso,Proteccion civil
+258,2026-04-30,0,Tonala,Bache,Baja,18,20.617321,-103.351674,Soleado,Resuelto,Gobierno
+259,2026-04-16,0,Tlaquepaque,Accidente,Media,69,20.655114,-103.374222,Nublado,No resuelto,Reporte ciudadano
+260,2026-04-15,0,Centro,Bache,Alta,71,20.685969,-103.397691,Soleado,En proceso,CFE
+261,2026-04-22,0,Centro,Semaforo descompuesto,Alta,18,20.71204,-103.268312,Lluvia,En proceso,CFE
+262,2026-04-22,0,Centro,Semaforo descompuesto,Alta,85,20.617249,-103.313983,Soleado,Resuelto,Policia
+263,2026-04-30,0,Centro,Obra en vialidad,Media,34,20.690834,-103.378307,Lluvia,Resuelto,Reporte ciudadano
+264,2026-04-22,0,Tonala,Transporte publico detenido,Media,16,20.614544,-103.27722,Nublado,En proceso,Reporte ciudadano
+265,2026-04-26,0,Centro,Inundacion,Alta,51,20.702011,-103.260467,Soleado,En proceso,Reporte ciudadano
+266,2026-04-15,0,Zapopan,Obra en vialidad,Baja,99,20.640006,-103.339022,Lluvia,Resuelto,Gobierno
+267,2026-04-18,0,Centro,Accidente,Alta,36,20.614041,-103.345769,Nublado,Resuelto,Proteccion civil
+268,2026-04-21,0,Tonala,Obra en vialidad,Media,80,20.713863,-103.335226,Nublado,No resuelto,Policia
+269,2026-04-16,0,Centro,Semaforo descompuesto,Media,63,20.72599,-103.353494,Nublado,En proceso,Gobierno
+270,2026-04-19,0,Zapopan,Obra en vialidad,Media,101,20.710542,-103.396799,Soleado,Resuelto,Policia
+271,2026-04-07,0,Tonala,Semaforo descompuesto,Alta,79,20.680519,-103.293465,Nublado,Resuelto,Gobierno
+272,2026-04-09,0,Zapopan,Accidente,Alta,16,20.632607,-103.315101,Soleado,Resuelto,Reporte ciudadano
+273,2026-04-12,0,Tonala,Manifestacion,Baja,34,20.702993,-103.304894,Lluvia,En proceso,App movilidad
+274,2026-04-21,0,Tonala,Transporte publico detenido,Alta,42,20.675461,-103.353554,Lluvia,No resuelto,CFE
+275,2026-04-28,0,Zapopan,Accidente,Baja,17,20.744363,-103.333344,Lluvia,En proceso,App movilidad
+276,2026-04-21,0,Tonala,Obra en vialidad,Media,114,20.672099,-103.305993,Lluvia,Resuelto,Proteccion civil
+277,2026-04-21,0,Tlaquepaque,Semaforo descompuesto,Baja,39,20.648887,-103.316927,Soleado,Resuelto,Reporte ciudadano
+278,2026-04-05,0,Tlaquepaque,Accidente,Baja,63,20.636229,-103.27511,Nublado,Resuelto,Policia
+279,2026-04-10,0,Zapopan,Inundacion,Media,96,20.621345,-103.309508,Lluvia,Resuelto,Reporte ciudadano
+280,2026-04-17,0,Zapopan,Semaforo descompuesto,Alta,110,20.731095,-103.27892,Lluvia,En proceso,App movilidad
+281,2026-04-30,0,Zapopan,Manifestacion,Media,97,20.720214,-103.282236,Lluvia,No resuelto,CFE
+282,2026-04-02,0,Tonala,Obra en vialidad,Media,77,20.703614,-103.339049,Lluvia,Resuelto,CFE
+283,2026-04-16,0,Zapopan,Transporte publico detenido,Media,80,20.679321,-103.26128,Soleado,Resuelto,Policia
+284,2026-04-01,0,Tlaquepaque,Transporte publico detenido,Alta,44,20.64672,-103.326778,Lluvia,En proceso,Policia
+285,2026-04-28,0,Tonala,Manifestacion,Alta,59,20.748089,-103.281739,Lluvia,No resuelto,App movilidad
+286,2026-04-09,0,Centro,Bache,Media,120,20.727087,-103.276044,Soleado,En proceso,CFE
+287,2026-04-10,0,Zapopan,Inundacion,Media,10,20.732244,-103.287428,Nublado,No resuelto,CFE
+288,2026-04-07,0,Zapopan,Transporte publico detenido,Alta,46,20.727358,-103.303321,Soleado,Resuelto,Reporte ciudadano
+289,2026-04-27,0,Tlaquepaque,Bache,Media,62,20.602262,-103.330627,Soleado,En proceso,App movilidad
+290,2026-04-18,0,Centro,Manifestacion,Media,120,20.699511,-103.345227,Soleado,Resuelto,Policia
+291,2026-04-05,0,Zapopan,Congestion por evento,Media,97,20.684689,-103.322147,Nublado,Resuelto,App movilidad
+292,2026-04-11,0,Centro,Manifestacion,Media,112,20.748079,-103.330431,Nublado,No resuelto,Policia
+293,2026-04-04,0,Tlaquepaque,Vehiculo descompuesto,Media,68,20.619101,-103.28672,Nublado,Resuelto,Gobierno
+294,2026-04-19,0,Zapopan,Congestion por evento,Alta,115,20.617635,-103.395118,Soleado,No resuelto,Policia
+295,2026-04-23,0,Centro,Vehiculo descompuesto,Alta,96,20.604651,-103.264318,Soleado,No resuelto,Proteccion civil
+296,2026-04-13,0,Tlaquepaque,Obra en vialidad,Media,58,20.62055,-103.354148,Nublado,No resuelto,Proteccion civil
+297,2026-04-28,0,Tonala,Accidente,Alta,73,20.681413,-103.345204,Lluvia,En proceso,Policia
+298,2026-04-25,0,Zapopan,Congestion por evento,Baja,81,20.631509,-103.303117,Lluvia,En proceso,Reporte ciudadano
+299,2026-04-14,0,Tonala,Vehiculo descompuesto,Baja,44,20.705828,-103.288425,Lluvia,Resuelto,App movilidad
+300,2026-04-05,0,Centro,Accidente,Baja,85,20.614082,-103.294523,Nublado,No resuelto,Proteccion civil
+301,2026-04-27,0,Zapopan,Vehiculo descompuesto,Baja,98,20.687932,-103.278142,Nublado,Resuelto,Reporte ciudadano
+302,2026-04-15,0,Tlaquepaque,Vehiculo descompuesto,Media,30,20.723259,-103.280005,Lluvia,Resuelto,App movilidad
+303,2026-04-29,0,Tonala,Semaforo descompuesto,Media,107,20.744436,-103.329106,Soleado,Resuelto,Reporte ciudadano
+304,2026-04-18,0,Centro,Vehiculo descompuesto,Baja,89,20.630061,-103.375944,Nublado,En proceso,Proteccion civil
+305,2026-04-27,0,Tonala,Manifestacion,Baja,88,20.645391,-103.270921,Soleado,En proceso,CFE
+306,2026-04-19,0,Tlaquepaque,Vehiculo descompuesto,Media,107,20.689165,-103.280165,Nublado,Resuelto,App movilidad
+307,2026-04-09,0,Tlaquepaque,Inundacion,Media,93,20.671372,-103.297171,Soleado,Resuelto,Policia
+308,2026-04-29,0,Centro,Manifestacion,Media,111,20.734838,-103.390458,Nublado,No resuelto,CFE
+309,2026-04-20,0,Zapopan,Vehiculo descompuesto,Alta,88,20.647636,-103.397238,Lluvia,No resuelto,Gobierno
+310,2026-04-16,0,Centro,Señaletica erronea,Baja,117,20.609406,-103.338877,Soleado,No resuelto,Proteccion civil
+311,2026-04-20,0,Tlaquepaque,Semaforo descompuesto,Alta,52,20.689948,-103.319496,Soleado,Resuelto,App movilidad
+312,2026-04-29,0,Zapopan,Transporte publico detenido,Alta,8,20.623706,-103.297445,Nublado,No resuelto,Policia
+313,2026-04-05,0,Tlaquepaque,Manifestacion,Baja,11,20.694206,-103.325031,Soleado,No resuelto,Reporte ciudadano
+314,2026-04-26,0,Zapopan,Manifestacion,Media,18,20.714182,-103.393201,Nublado,Resuelto,Proteccion civil
+315,2026-04-04,0,Centro,Accidente,Media,37,20.630396,-103.398097,Soleado,No resuelto,Reporte ciudadano
+316,2026-04-04,0,Zapopan,Accidente,Media,83,20.639478,-103.262541,Nublado,En proceso,Gobierno
+317,2026-04-03,0,Zapopan,Accidente,Baja,43,20.702227,-103.291843,Lluvia,En proceso,App movilidad
+318,2026-04-01,0,Centro,Transporte publico detenido,Media,68,20.68093,-103.394236,Nublado,En proceso,Reporte ciudadano
+319,2026-04-04,0,Tonala,Semaforo descompuesto,Media,31,20.638194,-103.396945,Lluvia,Resuelto,Proteccion civil
+320,2026-04-27,0,Tonala,Accidente,Alta,109,20.646488,-103.250683,Lluvia,Resuelto,Proteccion civil
+321,2026-04-25,0,Centro,Bache,Alta,119,20.733957,-103.28702,Soleado,Resuelto,CFE
+322,2026-04-11,0,Centro,Vehiculo descompuesto,Baja,108,20.676081,-103.323379,Soleado,Resuelto,Proteccion civil
+323,2026-04-17,0,Centro,Semaforo descompuesto,Baja,87,20.738201,-103.255864,Soleado,No resuelto,Reporte ciudadano
+324,2026-04-11,0,Tonala,Manifestacion,Baja,18,20.667794,-103.372668,Soleado,Resuelto,CFE
+325,2026-04-10,0,Zapopan,Semaforo descompuesto,Baja,24,20.72184,-103.369759,Soleado,En proceso,Reporte ciudadano
+326,2026-04-09,0,Centro,Manifestacion,Baja,58,20.686764,-103.349731,Soleado,No resuelto,Gobierno
+327,2026-04-12,0,Zapopan,Transporte publico detenido,Baja,83,20.675378,-103.268566,Nublado,En proceso,Proteccion civil
+328,2026-04-05,0,Tlaquepaque,Vehiculo descompuesto,Alta,102,20.731896,-103.274584,Soleado,Resuelto,Policia
+329,2026-04-09,0,Zapopan,Congestion por evento,Baja,69,20.716537,-103.338592,Lluvia,Resuelto,App movilidad
+330,2026-04-10,0,Zapopan,Semaforo descompuesto,Baja,44,20.628498,-103.30901,Nublado,Resuelto,CFE
+331,2026-04-17,0,Zapopan,Congestion por evento,Alta,17,20.61184,-103.394293,Lluvia,No resuelto,Gobierno
+332,2026-04-30,0,Zapopan,Manifestacion,Alta,17,20.649585,-103.355661,Lluvia,Resuelto,Gobierno
+333,2026-04-01,0,Zapopan,Manifestacion,Alta,89,20.630251,-103.292944,Lluvia,En proceso,Gobierno
+334,2026-04-15,0,Tlaquepaque,Accidente,Baja,62,20.69514,-103.292569,Lluvia,No resuelto,Gobierno
+335,2026-04-17,0,Tlaquepaque,Inundacion,Alta,83,20.602179,-103.281048,Nublado,Resuelto,App movilidad
+336,2026-04-10,0,Tlaquepaque,Bache,Baja,90,20.735256,-103.309746,Soleado,No resuelto,App movilidad
+337,2026-04-29,0,Tlaquepaque,Semaforo descompuesto,Baja,82,20.679439,-103.265493,Soleado,En proceso,Gobierno
+338,2026-04-21,0,Centro,Semaforo descompuesto,Baja,120,20.675151,-103.282426,Soleado,No resuelto,Policia
+339,2026-04-03,0,Tlaquepaque,Vehiculo descompuesto,Alta,45,20.662745,-103.312438,Soleado,En proceso,Policia
+340,2026-04-17,0,Zapopan,Accidente,Alta,40,20.639695,-103.298415,Soleado,En proceso,Reporte ciudadano
+341,2026-04-17,0,Centro,Vehiculo descompuesto,Baja,56,20.682407,-103.399537,Soleado,Resuelto,Reporte ciudadano
+342,2026-04-01,0,Zapopan,Manifestacion,Alta,34,20.676316,-103.27564,Lluvia,En proceso,CFE
+343,2026-04-20,0,Tonala,Bache,Media,71,20.723418,-103.393031,Nublado,En proceso,Policia
+344,2026-04-27,0,Tonala,Inundacion,Alta,73,20.609907,-103.293032,Soleado,En proceso,Gobierno
+345,2026-04-20,0,Tonala,Transporte publico detenido,Baja,31,20.654383,-103.307174,Lluvia,En proceso,Proteccion civil
+346,2026-04-10,0,Centro,Bache,Media,12,20.716481,-103.25568,Nublado,No resuelto,Policia
+347,2026-04-03,0,Tlaquepaque,Congestion por evento,Baja,80,20.606226,-103.313677,Lluvia,En proceso,Policia
+348,2026-04-15,0,Tonala,Bache,Media,49,20.702155,-103.292352,Lluvia,Resuelto,CFE
+349,2026-04-19,0,Tonala,Semaforo descompuesto,Alta,38,20.729504,-103.297534,Nublado,No resuelto,Proteccion civil
+350,2026-04-03,0,Centro,Obra en vialidad,Media,95,20.601717,-103.278429,Nublado,No resuelto,Policia
+351,2026-04-21,0,Zapopan,Congestion por evento,Baja,92,20.629055,-103.335732,Lluvia,En proceso,App movilidad
+352,2026-04-20,0,Tlaquepaque,Señaletica erronea,Baja,27,20.705046,-103.356505,Soleado,En proceso,Reporte ciudadano
+353,2026-04-23,0,Centro,Vehiculo descompuesto,Baja,22,20.607081,-103.326578,Lluvia,No resuelto,Policia
+354,2026-04-26,0,Tonala,Transporte publico detenido,Baja,69,20.705581,-103.301766,Soleado,En proceso,Policia
+355,2026-04-20,0,Zapopan,Obra en vialidad,Media,6,20.604048,-103.291827,Lluvia,No resuelto,Proteccion civil
+356,2026-04-08,0,Tlaquepaque,Bache,Media,68,20.72274,-103.383059,Nublado,No resuelto,Policia
+357,2026-04-08,0,Centro,Manifestacion,Baja,43,20.676917,-103.398533,Lluvia,No resuelto,Reporte ciudadano
+358,2026-04-26,0,Tonala,Manifestacion,Baja,86,20.646998,-103.33964,Lluvia,En proceso,Reporte ciudadano
+359,2026-04-29,0,Zapopan,Transporte publico detenido,Alta,31,20.626673,-103.269175,Soleado,En proceso,Gobierno
+360,2026-04-20,0,Tonala,Señaletica erronea,Baja,105,20.74056,-103.2988,Soleado,No resuelto,Proteccion civil
+361,2026-04-03,0,Tlaquepaque,Manifestacion,Alta,101,20.625012,-103.320297,Lluvia,Resuelto,CFE
+362,2026-04-20,0,Tlaquepaque,Transporte publico detenido,Alta,17,20.627854,-103.311971,Nublado,No resuelto,CFE
+363,2026-04-07,0,Tlaquepaque,Accidente,Alta,75,20.60391,-103.294366,Soleado,Resuelto,CFE
+364,2026-04-14,0,Centro,Obra en vialidad,Media,86,20.612048,-103.352377,Soleado,No resuelto,Gobierno
+365,2026-04-14,0,Zapopan,Accidente,Baja,28,20.628399,-103.279332,Nublado,Resuelto,Policia
+366,2026-04-30,0,Tlaquepaque,Semaforo descompuesto,Media,111,20.722992,-103.310624,Soleado,Resuelto,CFE
+367,2026-04-23,0,Tlaquepaque,Manifestacion,Alta,84,20.659755,-103.285415,Nublado,En proceso,Proteccion civil
+368,2026-04-22,0,Centro,Accidente,Baja,42,20.738995,-103.299123,Soleado,Resuelto,CFE
+369,2026-04-12,0,Zapopan,Obra en vialidad,Media,45,20.716369,-103.302724,Nublado,En proceso,Policia
+370,2026-04-17,0,Tonala,Congestion por evento,Alta,111,20.622322,-103.299664,Soleado,Resuelto,Reporte ciudadano
+371,2026-04-06,0,Tonala,Vehiculo descompuesto,Baja,22,20.635773,-103.279115,Nublado,En proceso,Policia
+372,2026-04-04,0,Zapopan,Semaforo descompuesto,Media,98,20.694436,-103.285541,Lluvia,En proceso,CFE
+373,2026-04-04,0,Centro,Semaforo descompuesto,Alta,69,20.704294,-103.384796,Soleado,No resuelto,Proteccion civil
+374,2026-04-20,0,Tonala,Bache,Media,7,20.618405,-103.296647,Nublado,En proceso,CFE
+375,2026-04-24,0,Tonala,Obra en vialidad,Alta,74,20.722464,-103.330579,Lluvia,No resuelto,Reporte ciudadano
+376,2026-04-26,0,Tonala,Accidente,Media,32,20.728766,-103.348377,Nublado,No resuelto,CFE
+377,2026-04-24,0,Tonala,Accidente,Baja,55,20.654418,-103.276898,Lluvia,No resuelto,App movilidad
+378,2026-04-21,0,Tlaquepaque,Congestion por evento,Baja,76,20.663871,-103.338486,Lluvia,No resuelto,Reporte ciudadano
+379,2026-04-08,0,Centro,Señaletica erronea,Media,118,20.686376,-103.280724,Nublado,En proceso,Proteccion civil
+380,2026-04-04,0,Tlaquepaque,Semaforo descompuesto,Alta,53,20.60934,-103.270966,Nublado,En proceso,App movilidad
+381,2026-04-09,0,Centro,Bache,Baja,15,20.661238,-103.263883,Nublado,No resuelto,Proteccion civil
+382,2026-04-13,0,Tonala,Congestion por evento,Alta,59,20.731889,-103.280735,Nublado,Resuelto,Reporte ciudadano
+383,2026-04-19,0,Centro,Bache,Alta,29,20.695916,-103.391063,Soleado,Resuelto,CFE
+384,2026-04-22,0,Centro,Obra en vialidad,Baja,47,20.640491,-103.272916,Nublado,En proceso,CFE
+385,2026-04-07,0,Zapopan,Señaletica erronea,Baja,12,20.721599,-103.380024,Nublado,En proceso,Proteccion civil
+386,2026-04-03,0,Zapopan,Congestion por evento,Media,50,20.686458,-103.291243,Nublado,Resuelto,Reporte ciudadano
+387,2026-04-05,0,Tlaquepaque,Accidente,Alta,98,20.702585,-103.312264,Soleado,Resuelto,App movilidad
+388,2026-04-28,0,Zapopan,Congestion por evento,Media,89,20.736958,-103.377112,Soleado,En proceso,Gobierno
+389,2026-04-14,0,Tlaquepaque,Vehiculo descompuesto,Media,97,20.669018,-103.333838,Lluvia,Resuelto,Reporte ciudadano
+390,2026-04-12,0,Tlaquepaque,Vehiculo descompuesto,Baja,28,20.736908,-103.385664,Soleado,No resuelto,App movilidad
+391,2026-04-24,0,Tonala,Congestion por evento,Media,58,20.622428,-103.267767,Soleado,Resuelto,Reporte ciudadano
+392,2026-04-07,0,Centro,Vehiculo descompuesto,Media,59,20.673625,-103.256384,Lluvia,Resuelto,Reporte ciudadano
+393,2026-04-23,0,Tlaquepaque,Manifestacion,Media,46,20.629297,-103.353532,Nublado,En proceso,Proteccion civil
+394,2026-04-05,0,Tlaquepaque,Inundacion,Media,100,20.747205,-103.252538,Nublado,No resuelto,Gobierno
+395,2026-04-14,0,Tlaquepaque,Vehiculo descompuesto,Baja,103,20.748028,-103.2595,Nublado,No resuelto,Reporte ciudadano
+396,2026-04-16,0,Tonala,Señaletica erronea,Media,14,20.616825,-103.278722,Lluvia,Resuelto,Proteccion civil
+397,2026-04-25,0,Tonala,Transporte publico detenido,Baja,16,20.671529,-103.391272,Nublado,Resuelto,Reporte ciudadano
+398,2026-04-28,0,Zapopan,Accidente,Media,90,20.725453,-103.351866,Lluvia,No resuelto,CFE
+399,2026-04-09,0,Tlaquepaque,Señaletica erronea,Media,13,20.729957,-103.254369,Nublado,Resuelto,Proteccion civil
+400,2026-04-20,0,Tlaquepaque,Vehiculo descompuesto,Baja,42,20.649761,-103.26147,Lluvia,No resuelto,Proteccion civil
+401,2026-04-27,0,Zapopan,Congestion por evento,Baja,53,20.693626,-103.254798,Lluvia,No resuelto,Policia
+402,2026-04-15,0,Zapopan,Obra en vialidad,Media,55,20.682315,-103.386648,Soleado,En proceso,Policia
+403,2026-04-08,0,Centro,Accidente,Alta,76,20.624846,-103.296978,Nublado,Resuelto,Policia
+404,2026-04-14,0,Tonala,Manifestacion,Alta,113,20.667295,-103.3574,Soleado,En proceso,Proteccion civil
+405,2026-04-25,0,Zapopan,Transporte publico detenido,Alta,57,20.656489,-103.324737,Lluvia,No resuelto,Proteccion civil
+406,2026-04-03,0,Centro,Señaletica erronea,Baja,78,20.661982,-103.339318,Nublado,En proceso,CFE
+407,2026-04-03,0,Tonala,Transporte publico detenido,Alta,41,20.614106,-103.350438,Lluvia,No resuelto,CFE
+408,2026-04-08,0,Tonala,Manifestacion,Baja,38,20.694005,-103.283457,Lluvia,No resuelto,App movilidad
+409,2026-04-28,0,Centro,Obra en vialidad,Media,60,20.730529,-103.28504,Lluvia,En proceso,CFE
+410,2026-04-14,0,Centro,Bache,Baja,7,20.706141,-103.39759,Soleado,En proceso,App movilidad
+411,2026-04-05,0,Zapopan,Inundacion,Alta,62,20.739816,-103.399266,Nublado,En proceso,Reporte ciudadano
+412,2026-04-27,0,Centro,Señaletica erronea,Alta,98,20.682625,-103.277663,Soleado,No resuelto,App movilidad
+413,2026-04-23,0,Centro,Obra en vialidad,Alta,12,20.714687,-103.380555,Lluvia,Resuelto,App movilidad
+414,2026-04-16,0,Zapopan,Congestion por evento,Media,38,20.724103,-103.268576,Lluvia,No resuelto,CFE
+415,2026-04-22,0,Zapopan,Manifestacion,Alta,37,20.6315,-103.38471,Nublado,Resuelto,Proteccion civil
+416,2026-04-12,0,Centro,Señaletica erronea,Alta,63,20.657183,-103.294277,Soleado,En proceso,Reporte ciudadano
+417,2026-04-17,0,Tlaquepaque,Congestion por evento,Baja,23,20.641377,-103.285719,Lluvia,No resuelto,Reporte ciudadano
+418,2026-04-28,0,Tonala,Congestion por evento,Alta,86,20.640619,-103.251086,Nublado,En proceso,App movilidad
+419,2026-04-05,0,Zapopan,Transporte publico detenido,Media,63,20.632417,-103.348711,Lluvia,Resuelto,Policia
+420,2026-04-17,0,Zapopan,Vehiculo descompuesto,Alta,11,20.641029,-103.262571,Lluvia,No resuelto,Proteccion civil
+421,2026-04-05,0,Centro,Bache,Media,110,20.701181,-103.291153,Soleado,En proceso,App movilidad
+422,2026-04-19,0,Tlaquepaque,Señaletica erronea,Media,11,20.73598,-103.377688,Soleado,No resuelto,CFE
+423,2026-04-14,0,Zapopan,Semaforo descompuesto,Media,89,20.713929,-103.341009,Nublado,En proceso,CFE
+424,2026-04-04,0,Tonala,Congestion por evento,Baja,51,20.625518,-103.398553,Lluvia,No resuelto,App movilidad
+425,2026-04-19,0,Zapopan,Obra en vialidad,Media,101,20.603891,-103.300596,Nublado,En proceso,Gobierno
+426,2026-04-25,0,Zapopan,Señaletica erronea,Baja,20,20.63356,-103.287009,Nublado,En proceso,Proteccion civil
+427,2026-04-20,0,Tonala,Obra en vialidad,Alta,39,20.731038,-103.298201,Nublado,Resuelto,CFE
+428,2026-04-19,0,Tonala,Inundacion,Media,57,20.638064,-103.265942,Nublado,Resuelto,CFE
+429,2026-04-11,0,Tlaquepaque,Manifestacion,Media,31,20.747989,-103.294958,Nublado,No resuelto,CFE
+430,2026-04-09,0,Zapopan,Accidente,Alta,43,20.722315,-103.392169,Lluvia,Resuelto,CFE
+431,2026-04-16,0,Tlaquepaque,Transporte publico detenido,Alta,111,20.62769,-103.37478,Lluvia,No resuelto,Policia
+432,2026-04-09,0,Zapopan,Transporte publico detenido,Baja,36,20.74485,-103.300578,Soleado,No resuelto,Reporte ciudadano
+433,2026-04-09,0,Tlaquepaque,Manifestacion,Baja,109,20.676104,-103.26333,Lluvia,No resuelto,Gobierno
+434,2026-04-17,0,Zapopan,Obra en vialidad,Alta,63,20.636798,-103.333637,Soleado,En proceso,Proteccion civil
+435,2026-04-21,0,Tlaquepaque,Bache,Alta,74,20.682684,-103.383655,Lluvia,No resuelto,Gobierno
+436,2026-04-06,0,Tonala,Semaforo descompuesto,Baja,76,20.674219,-103.322758,Nublado,No resuelto,Reporte ciudadano
+437,2026-04-09,0,Zapopan,Congestion por evento,Baja,65,20.738446,-103.327437,Lluvia,En proceso,Reporte ciudadano
+438,2026-04-22,0,Tonala,Obra en vialidad,Media,100,20.672733,-103.336164,Lluvia,En proceso,Proteccion civil
+439,2026-04-16,0,Tlaquepaque,Obra en vialidad,Media,27,20.687174,-103.386812,Lluvia,Resuelto,Reporte ciudadano
+440,2026-04-24,0,Tlaquepaque,Bache,Media,65,20.707878,-103.397199,Lluvia,En proceso,CFE
+441,2026-04-05,0,Tlaquepaque,Semaforo descompuesto,Baja,49,20.723716,-103.253224,Nublado,Resuelto,Proteccion civil
+442,2026-04-04,0,Tlaquepaque,Congestion por evento,Alta,60,20.709415,-103.30265,Nublado,No resuelto,App movilidad
+443,2026-04-14,0,Centro,Accidente,Alta,27,20.745549,-103.337646,Nublado,En proceso,CFE
+444,2026-04-09,0,Tonala,Obra en vialidad,Baja,98,20.610586,-103.392884,Nublado,No resuelto,App movilidad
+445,2026-04-11,0,Tlaquepaque,Bache,Media,33,20.74816,-103.285225,Soleado,En proceso,App movilidad
+446,2026-04-17,0,Tonala,Accidente,Alta,109,20.693514,-103.305052,Lluvia,No resuelto,Policia
+447,2026-04-27,0,Tlaquepaque,Inundacion,Media,25,20.681721,-103.360846,Nublado,Resuelto,CFE
+448,2026-04-26,0,Tlaquepaque,Inundacion,Baja,5,20.718042,-103.361973,Soleado,Resuelto,App movilidad
+449,2026-04-27,0,Tonala,Semaforo descompuesto,Baja,61,20.707731,-103.362065,Nublado,Resuelto,Proteccion civil
+450,2026-04-03,0,Zapopan,Accidente,Alta,118,20.674777,-103.391836,Lluvia,No resuelto,Proteccion civil
+451,2026-04-01,0,Centro,Accidente,Alta,28,20.616505,-103.252017,Soleado,No resuelto,Policia
+452,2026-04-02,0,Tonala,Accidente,Baja,104,20.664263,-103.376308,Nublado,No resuelto,Proteccion civil
+453,2026-04-25,0,Tonala,Señaletica erronea,Media,78,20.667512,-103.297911,Nublado,Resuelto,Policia
+454,2026-04-01,0,Centro,Accidente,Alta,8,20.636846,-103.317659,Lluvia,No resuelto,Proteccion civil
+455,2026-04-27,0,Zapopan,Obra en vialidad,Alta,17,20.693299,-103.28145,Lluvia,En proceso,CFE
+456,2026-04-13,0,Tlaquepaque,Accidente,Baja,108,20.67928,-103.343943,Lluvia,En proceso,App movilidad
+457,2026-04-20,0,Tlaquepaque,Congestion por evento,Alta,9,20.640901,-103.331444,Soleado,No resuelto,Policia
+458,2026-04-15,0,Tlaquepaque,Accidente,Alta,68,20.654254,-103.311153,Soleado,En proceso,Reporte ciudadano
+459,2026-04-18,0,Tlaquepaque,Transporte publico detenido,Baja,10,20.696196,-103.291153,Nublado,En proceso,CFE
+460,2026-04-22,0,Tonala,Accidente,Baja,114,20.683541,-103.362427,Nublado,En proceso,Reporte ciudadano
+461,2026-04-20,0,Tonala,Semaforo descompuesto,Baja,13,20.679307,-103.329622,Nublado,Resuelto,Reporte ciudadano
+462,2026-04-21,0,Centro,Obra en vialidad,Alta,107,20.621086,-103.360938,Soleado,No resuelto,Reporte ciudadano
+463,2026-04-21,0,Tonala,Bache,Baja,94,20.655526,-103.371351,Soleado,Resuelto,App movilidad
+464,2026-04-13,0,Tlaquepaque,Congestion por evento,Baja,106,20.601827,-103.395521,Soleado,Resuelto,Policia
+465,2026-04-28,0,Tonala,Accidente,Baja,71,20.714597,-103.263451,Lluvia,Resuelto,Reporte ciudadano
+466,2026-04-20,0,Tlaquepaque,Señaletica erronea,Media,11,20.743306,-103.314368,Soleado,En proceso,App movilidad
+467,2026-04-02,0,Tlaquepaque,Inundacion,Media,96,20.73627,-103.34823,Lluvia,No resuelto,Proteccion civil
+468,2026-04-21,0,Tlaquepaque,Transporte publico detenido,Alta,73,20.722798,-103.360632,Nublado,Resuelto,Reporte ciudadano
+469,2026-04-11,0,Tonala,Señaletica erronea,Alta,32,20.741432,-103.288673,Nublado,No resuelto,App movilidad
+470,2026-04-10,0,Zapopan,Señaletica erronea,Alta,29,20.623517,-103.381673,Soleado,Resuelto,Policia
+471,2026-04-14,0,Centro,Semaforo descompuesto,Alta,62,20.702065,-103.282444,Lluvia,No resuelto,CFE
+472,2026-04-11,0,Tlaquepaque,Congestion por evento,Baja,23,20.629378,-103.270447,Nublado,Resuelto,Policia
+473,2026-04-05,0,Tonala,Vehiculo descompuesto,Media,79,20.621132,-103.325725,Nublado,Resuelto,Reporte ciudadano
+474,2026-04-29,0,Zapopan,Manifestacion,Media,25,20.644745,-103.379536,Nublado,En proceso,App movilidad
+475,2026-04-26,0,Tlaquepaque,Semaforo descompuesto,Baja,115,20.655893,-103.344936,Soleado,En proceso,CFE
+476,2026-04-23,0,Zapopan,Congestion por evento,Media,66,20.644749,-103.343496,Soleado,Resuelto,Gobierno
+477,2026-04-24,0,Centro,Manifestacion,Media,64,20.733732,-103.344993,Lluvia,No resuelto,Gobierno
+478,2026-04-10,0,Zapopan,Señaletica erronea,Alta,88,20.622159,-103.348564,Nublado,Resuelto,CFE
+479,2026-04-05,0,Zapopan,Semaforo descompuesto,Alta,21,20.664099,-103.333994,Lluvia,En proceso,Gobierno
+480,2026-04-04,0,Centro,Bache,Media,86,20.677009,-103.347553,Lluvia,No resuelto,Gobierno
+481,2026-04-01,0,Centro,Vehiculo descompuesto,Media,62,20.600841,-103.372187,Lluvia,Resuelto,Gobierno
+482,2026-04-24,0,Tlaquepaque,Congestion por evento,Baja,85,20.655443,-103.395034,Soleado,En proceso,App movilidad
+483,2026-04-21,0,Zapopan,Bache,Media,63,20.602821,-103.308858,Lluvia,No resuelto,Proteccion civil
+484,2026-04-27,0,Tonala,Obra en vialidad,Alta,19,20.60636,-103.310593,Lluvia,No resuelto,Gobierno
+485,2026-04-28,0,Tonala,Inundacion,Baja,42,20.622888,-103.368238,Nublado,Resuelto,CFE
+486,2026-04-14,0,Tonala,Vehiculo descompuesto,Baja,22,20.746918,-103.386561,Nublado,En proceso,Reporte ciudadano
+487,2026-04-23,0,Tlaquepaque,Señaletica erronea,Baja,85,20.608737,-103.301136,Nublado,Resuelto,Gobierno
+488,2026-04-01,0,Zapopan,Manifestacion,Media,110,20.605667,-103.375671,Soleado,Resuelto,CFE
+489,2026-04-01,0,Centro,Manifestacion,Alta,15,20.676475,-103.30005,Nublado,En proceso,Gobierno
+490,2026-04-04,0,Centro,Accidente,Media,109,20.739086,-103.373335,Soleado,En proceso,Policia
+491,2026-04-25,0,Tonala,Congestion por evento,Baja,71,20.745241,-103.273543,Lluvia,En proceso,Proteccion civil
+492,2026-04-13,0,Tonala,Bache,Alta,94,20.729091,-103.331084,Nublado,No resuelto,Reporte ciudadano
+493,2026-04-06,0,Zapopan,Manifestacion,Baja,87,20.622482,-103.356815,Nublado,No resuelto,Proteccion civil
+494,2026-04-09,0,Tonala,Señaletica erronea,Alta,63,20.73957,-103.268102,Soleado,No resuelto,Gobierno
+495,2026-04-07,0,Zapopan,Accidente,Media,83,20.712217,-103.27777,Nublado,En proceso,CFE
+496,2026-04-19,0,Centro,Inundacion,Alta,66,20.627493,-103.30119,Lluvia,No resuelto,CFE
+497,2026-04-27,0,Tonala,Bache,Baja,60,20.703448,-103.370976,Nublado,En proceso,Reporte ciudadano
+498,2026-04-01,0,Tlaquepaque,Transporte publico detenido,Media,117,20.629943,-103.364132,Nublado,No resuelto,Proteccion civil
+499,2026-04-09,0,Tlaquepaque,Semaforo descompuesto,Media,119,20.686145,-103.379285,Lluvia,En proceso,App movilidad
+500,2026-04-19,0,Zapopan,Accidente,Media,11,20.704067,-103.299666,Soleado,Resuelto,App movilidad
