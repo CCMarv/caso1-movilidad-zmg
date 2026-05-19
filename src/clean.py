@@ -62,7 +62,7 @@ def construir_fct_incidentes(df_raw: pd.DataFrame) -> pd.DataFrame:
             df[col] = pd.NA
 
     # Parse dates
-    if not np.issubdtype(df["fecha"].dtype, np.datetime64):
+    if not pd.api.types.is_datetime64_any_dtype(df["fecha"]):
         df["fecha"] = pd.to_datetime(df["fecha"], errors="coerce")
 
     # Normalize numeric retraso
@@ -84,7 +84,24 @@ def construir_fct_incidentes(df_raw: pd.DataFrame) -> pd.DataFrame:
         df_fct["severidad"] = pd.Categorical(df_fct["severidad"], categories=SEVERIDAD_ORDEN, ordered=True)
 
     # Minimal column selection
-    cols_keep = [c for c in ["id_reporte", "fecha", "hora_int", "zona", "tipo_incidente", "severidad", "retraso_min", "latitud", "longitud"] if c in df_fct.columns]
+    cols_keep = [
+        c
+        for c in [
+            "id_reporte",
+            "fecha",
+            "hora_int",
+            "zona",
+            "tipo_incidente",
+            "severidad",
+            "retraso_min",
+            "latitud",
+            "longitud",
+            "clima",
+            "estado",
+            "fuente",
+        ]
+        if c in df_fct.columns
+    ]
     return df_fct[cols_keep]
 
 

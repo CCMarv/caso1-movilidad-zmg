@@ -2,6 +2,42 @@
 
 Este documento convierte el plan del proyecto en un tablero operativo estricto. Cada tarjeta tiene identificador, tipo de tarea, dependencias, entregable y criterio de salida. El objetivo es habilitar coordinación colaborativa desde el inicio, sin ambigüedad sobre qué puede ejecutarse en paralelo y qué está bloqueado.
 
+## Tabla de control de estado
+
+Estado real actual de cada tarjeta según los artefactos presentes en el repositorio al momento de esta revisión.
+
+| Fase | ID | Estado actual | Evidencia real |
+|---|---|---|---|
+| 1 | F1-01 | Completada | `docs/f1-01_tabla_atributos_munzner.md` existe y contiene la tabla validada. |
+| 1 | F1-02 | Completada | `plan.md` ya documenta las acciones de consulta Identify / Compare / Summarize. |
+| 1 | F1-03 | Completada | `plan.md` ya incluye la Big Idea y la audiencia primaria. |
+| 2 | F2-01 | Completada | La estructura base del proyecto existe: `data/`, `notebooks/`, `src/`, `docs/`, `outputs/`, `powerbi/`, `scripts/`. |
+| 2 | F2-02 | Completada | `data/curated/` ya contiene `fct_incidentes.parquet`, `dim_tiempo.parquet` y `dim_zona.parquet` materializados desde `src/clean.py`. |
+| 2 | F2-03 | Completada | `src/kpi.py` ya implementa helpers de KPI (`kpi_por_zona`, `kpi_hora_clima`, `kpi_zona_tipo`). |
+| 2 | F2-04 | En progreso | `scripts/run_wrangling.py` existe, pero `notebooks/01_wrangling.ipynb` está vacío. |
+| 2 | F2-05 | Pendiente | No existe `docs/codebook.md`. |
+| 2 | F2-06 | Pendiente | No existe `docs/datasheet.md`. |
+| 3 | F3-01 | Pendiente | No existe `notebooks/02_eda.ipynb`. |
+| 3 | F3-02 | Pendiente | `outputs/figuras_eda/` solo contiene `.gitkeep`. |
+| 3 | F3-03 | Pendiente | `outputs/tablas_kpi/` solo contiene `.gitkeep`. |
+| 3 | F3-04 | Pendiente | No existe `docs/anomaly_report.md`. |
+| 4 | F4-01 | Pendiente | `powerbi/` solo contiene `.gitkeep`; no hay modelo ni `.pbix`. |
+| 4 | F4-02 | Pendiente | No hay artefacto de relaciones del modelo de datos. |
+| 4 | F4-03 | Pendiente | No hay medidas DAX registradas en el repo. |
+| 4 | F4-04 | Pendiente | No hay bloque 3, 4 y 5 de medidas DAX documentado. |
+| 4 | F4-05 | Pendiente | No hay bloque 6 y 7 de medidas DAX documentado. |
+| 4 | F4-06 | Pendiente | No existe página 1 del dashboard en el repo. |
+| 4 | F4-07 | Pendiente | No existe página 2 del dashboard en el repo. |
+| 4 | F4-08 | Pendiente | No existe página 3 del dashboard en el repo. |
+| 4 | F4-09 | Pendiente | No hay checklist visual ni auditoría final registrada. |
+| 5 | F5-01 | Pendiente | `data/geo/` está vacío. |
+| 5 | F5-02 | Pendiente | No hay mapa estático Python ni archivo geográfico exportado. |
+| 5 | F5-03 | Pendiente | No existe visual geográfico interactivo en Power BI. |
+| 6 | F6-01 | Pendiente | No existe estructura de reporte (`00` al `07`) en docs. |
+| 6 | F6-02 | Pendiente | No hay anotaciones preatencionales registradas. |
+| 6 | F6-03 | Pendiente | No existe checklist final de cierre. |
+| 6 | F6-04 | Completada | `requirements.txt` existe y fija las dependencias principales del flujo. |
+
 ## Convención estricta
 
 ### Tipos de tarea
@@ -91,7 +127,6 @@ Cada tarjeta se documenta así:
 - **Estado**: COMPLETADO
 
 ### F2-03 · Implementar `src/kpi.py` — cálculo de KPIs
- [x] F2-04: Add wrangling notebook/runner
 - **Tipo**: VALIDACIÓN
 ### F2-05 · Redactar `docs/codebook.md`
 - **Tipo**: ANÁLISIS
@@ -232,7 +267,7 @@ Cada tarjeta se documenta así:
 - **Depende de**: F2-02, F3-02, F5-02
 - **Entregable**: archivo final de dependencias
 - **Criterio de salida**: el flujo completo puede reproducirse con dependencias fijadas.
- - **Estado**: COMPLETADO
+- **Estado**: COMPLETADO
 
 ## Mapa de arranque para trabajo colaborativo
 
