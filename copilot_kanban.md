@@ -81,6 +81,7 @@ Cada tarjeta se documenta así:
 - **Depende de**: F1-03
 - **Entregable**: árbol de carpetas `caso1_movilidad_zmg/`
 - **Criterio de salida**: existen rutas separadas para crudo, curado, notebooks, src, docs, outputs y Power BI.
+- **Estado**: COMPLETADO
 
 ### F2-02 · Implementar `src/clean.py` — pipeline de wrangling
 - **Tipo**: PROGRAMACIÓN
