@@ -16,7 +16,7 @@ Estado real actual de cada tarjeta según los artefactos presentes en el reposit
 | 2 | F2-03 | Completada | `src/kpi.py` ya implementa helpers de KPI (`kpi_por_zona`, `kpi_hora_clima`, `kpi_zona_tipo`). |
 | 2 | F2-04 | Completada | `scripts/run_wrangling.py` ejecuta la materialización y `notebooks/01_wrangling.ipynb` ya contiene celdas de wrangling y verificación de salidas. |
 | 2 | F2-05 | Completada | `docs/codebook.md` documenta variables canónicas, dominios y reglas de validación del dataset curado. |
-| 2 | F2-06 | Pendiente | No existe `docs/datasheet.md`. |
+| 2 | F2-06 | Completada | `docs/datasheet.md` ya contextualiza motivación, preprocesamiento, sesgos y limitaciones del dataset. |
 | 3 | F3-01 | Pendiente | No existe `notebooks/02_eda.ipynb`. |
 | 3 | F3-02 | Pendiente | `outputs/figuras_eda/` solo contiene `.gitkeep`. |
 | 3 | F3-03 | Pendiente | `outputs/tablas_kpi/` solo contiene `.gitkeep`. |
