@@ -217,7 +217,7 @@ def construir_fct_incidentes(df_raw: pd.DataFrame) -> pd.DataFrame:
         # mutate: parsing y tipado
         .assign(
             fecha=lambda d: pd.to_datetime(d["fecha"], errors="coerce"),
-            hora_int=lambda d: pd.to_numeric(
+            hora=lambda d: pd.to_numeric(
                 d["hora"].astype(str).str.extract(r"(\d{1,2})")[0],
                 errors="coerce",
             ).astype("Int8"),
@@ -234,7 +234,7 @@ def construir_fct_incidentes(df_raw: pd.DataFrame) -> pd.DataFrame:
         )
         # mutate: features derivadas
         .assign(
-            es_hora_pico=lambda d: d["hora_int"].isin(HORAS_PICO),
+            es_hora_pico=lambda d: d["hora"].isin(HORAS_PICO),
             es_lluvia=lambda d: d["clima"].str.lower().eq("lluvia"),
             es_falla_infra=lambda d: d["tipo_incidente"].isin([
                 "Semaforos descompuestos",
@@ -244,7 +244,7 @@ def construir_fct_incidentes(df_raw: pd.DataFrame) -> pd.DataFrame:
             ]),
             severidad_num=lambda d: d["severidad"].cat.codes.astype("Int8"),
             franja=lambda d: pd.cut(
-                d["hora_int"].astype("Int16"),
+                d["hora"].astype("Int16"),
                 bins=[-1, 5, 11, 16, 20, 23],
                 labels=["Madrugada", "Mañana", "Tarde", "Pico nocturno", "Noche"],
             ),
@@ -259,7 +259,7 @@ def construir_fct_incidentes(df_raw: pd.DataFrame) -> pd.DataFrame:
                                                    inclusive="both")])
         # deduplicar y reordenar
         .drop_duplicates(subset=["id_reporte"])
-        .sort_values(["fecha", "hora_int"])
+        .sort_values(["fecha", "hora"])
         .reset_index(drop=True)
     )
     return df_fct
@@ -380,7 +380,7 @@ def kpi_por_zona(fct: pd.DataFrame) -> pd.DataFrame:
 def kpi_hora_clima(fct: pd.DataFrame) -> pd.DataFrame:
     """Matriz hora x clima para heatmap de Fase 4."""
     return (
-        fct.groupby(["hora_int", "clima"], observed=True)
+        fct.groupby(["hora", "clima"], observed=True)
         .agg(
             n_incidentes=("id_reporte", "count"),
             retraso_medio=("retraso_min", "mean"),
@@ -492,7 +492,7 @@ p90 = fct.loc[mask_semaforo, "retraso_min"].quantile(0.90)
 puntos_criticos = (
     fct.loc[mask_semaforo & (fct["retraso_min"] >= p90),
             ["id_reporte", "zona", "latitud", "longitud",
-             "retraso_min", "hora_int", "fecha"]]
+             "retraso_min", "hora", "fecha"]]
     .sort_values("retraso_min", ascending=False)
     .reset_index(drop=True)
 )
@@ -531,7 +531,7 @@ Las visualizaciones de EDA son **descartables** (Wilke cap. 28): no se publican,
 ```python
 fig, ax = plt.subplots(figsize=(8, 4))
 sns.histplot(
-    data=fct, x="hora_int", bins=24,
+    data=fct, x="hora", bins=24,
     color="#3b5b8a", edgecolor="white", ax=ax,
 )
 ax.set(xlabel="Hora (0–23)", ylabel="Frecuencia de incidentes",
@@ -594,9 +594,9 @@ plt.close(fig)
 
 ```python
 matriz = (
-    fct.groupby(["zona", "hora_int"], observed=True)
+    fct.groupby(["zona", "hora"], observed=True)
        .size().rename("n").reset_index()
-       .pivot(index="zona", columns="hora_int", values="n")
+       .pivot(index="zona", columns="hora", values="n")
        .fillna(0)
 )
 
@@ -715,7 +715,7 @@ Cada visual del dashboard explicativo incluye una **anotación integrada** que e
    └────────────────┘            │ clima_key (FK)           │            └────────────────────┘
                                  │ tipo_key (FK)            │
    ┌──────────────────────┐ N:1  │ severidad_key (FK)       │ N:1   ┌──────────────────────────┐
-   │ Dim_Tipo_Incidente   │◀─────│ hora_int                 │──────▶│      Dim_Severidad       │
+   │ Dim_Tipo_Incidente   │◀─────│ hora                     │──────▶│      Dim_Severidad       │
    │ tipo_key (PK)        │      │ retraso_min              │       │ severidad_key (PK)       │
    │ tipo_incidente       │      │ latitud, longitud        │       │ severidad (ord)          │
    │ es_infraestructura   │      │ es_hora_pico             │       │ peso_relativo            │

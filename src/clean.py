@@ -16,6 +16,16 @@ BBOX_LNG = (-103.55, -103.15)
 RETRASO_MIN, RETRASO_MAX = 0, 240
 SEVERIDAD_ORDEN = ["Baja", "Media", "Alta"]
 
+# INEGI 2020 — proxy estable de exposicion para tasas normalizadas
+POBLACION_ZMG: dict[str, int] = {
+    "Centro": 1_385_629,
+    "Zapopan": 1_476_491,
+    "Tlaquepaque": 687_127,
+    "Tonala": 569_913,
+    "Tlajomulco": 727_750,
+    "El Salto": 230_064,
+}
+
 
 def cargar_crudo(path: Path) -> pd.DataFrame:
     """Read the raw Excel file into a DataFrame.
@@ -70,9 +80,9 @@ def construir_fct_incidentes(df_raw: pd.DataFrame) -> pd.DataFrame:
 
     # Hour as integer
     if "hora" in df.columns:
-        df["hora_int"] = pd.to_numeric(df["hora"], errors="coerce").fillna(0).astype(int)
+        df["hora"] = pd.to_numeric(df["hora"], errors="coerce").fillna(0).astype(int)
     else:
-        df["hora_int"] = df["fecha"].dt.hour.fillna(0).astype(int)
+        df["hora"] = df["fecha"].dt.hour.fillna(0).astype(int)
 
     # Filter by bounding box where coordinates present
     lat_ok = df["latitud"].between(BBOX_LAT[0], BBOX_LAT[1], inclusive="both") if "latitud" in df.columns else pd.Series(True, index=df.index)
@@ -89,7 +99,7 @@ def construir_fct_incidentes(df_raw: pd.DataFrame) -> pd.DataFrame:
         for c in [
             "id_reporte",
             "fecha",
-            "hora_int",
+            "hora",
             "zona",
             "tipo_incidente",
             "severidad",
@@ -107,19 +117,20 @@ def construir_fct_incidentes(df_raw: pd.DataFrame) -> pd.DataFrame:
 
 def construir_dim_tiempo(df_fct: pd.DataFrame) -> pd.DataFrame:
     dias = pd.date_range(start=df_fct["fecha"].min().date(), end=df_fct["fecha"].max().date())
-    dim = pd.DataFrame({"date": dias})
-    dim["year"] = dim["date"].dt.year
-    dim["month"] = dim["date"].dt.month
-    dim["day"] = dim["date"].dt.day
+    dim = pd.DataFrame({"fecha": dias})
+    dim["anio"] = dim["fecha"].dt.year
+    dim["mes"] = dim["fecha"].dt.month
+    dim["dia"] = dim["fecha"].dt.day
     return dim
 
 
 def construir_dim_zona(df_fct: pd.DataFrame) -> pd.DataFrame:
     if "zona" in df_fct.columns:
         dim = df_fct[["zona"]].drop_duplicates().reset_index(drop=True)
-        dim["zona_id"] = dim.index + 1
+        dim["id_zona"] = dim.index + 1
+        dim["poblacion"] = dim["zona"].map(POBLACION_ZMG).astype("Int64")
         return dim
-    return pd.DataFrame(columns=["zona", "zona_id"])
+    return pd.DataFrame(columns=["zona", "id_zona", "poblacion"])
 
 
 def materializar(df_raw: pd.DataFrame, out_dir: Path) -> None:

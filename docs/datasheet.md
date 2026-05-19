@@ -41,7 +41,7 @@ El pipeline de `src/clean.py` realiza:
 
 ## 8) Calidad y validacion
 - Se valida rango de coordenadas dentro de ZMG.
-- Se valida `hora_int` en [0, 23] y `retraso_min` en [0, 240].
+- Se valida `hora` en [0, 23] y `retraso_min` en [0, 240].
 - Se recomienda registrar anomalias y exclusiones en `docs/anomaly_report.md`.
 
 ## 9) Consideraciones eticas

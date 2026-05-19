@@ -1,4 +1,4 @@
-id_reporte,fecha,hora_int,zona,tipo_incidente,severidad,retraso_min,latitud,longitud,clima,estado,fuente
+id_reporte,fecha,hora,zona,tipo_incidente,severidad,retraso_min,latitud,longitud,clima,estado,fuente
 1,2026-04-05,0,Tlaquepaque,Señaletica erronea,Alta,99,20.63867,-103.304805,Nublado,Resuelto,Policia
 2,2026-04-09,0,Tonala,Bache,Alta,34,20.640218,-103.255799,Soleado,No resuelto,Reporte ciudadano
 3,2026-04-11,0,Zapopan,Transporte publico detenido,Media,74,20.721587,-103.361455,Soleado,Resuelto,Gobierno

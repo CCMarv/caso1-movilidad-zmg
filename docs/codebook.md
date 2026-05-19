@@ -9,7 +9,7 @@ Este codebook documenta variables del dataset curado generado por `src/clean.py`
 |---|---|---|---|---|---|---|
 | `id_reporte` | `ID_Reporte` | Categórico nominal | Entero positivo, único por incidente | `notna() and nunique()==n_rows` | Excluir filas con id nulo o duplicado en validación de calidad | Archivo crudo Excel |
 | `fecha` | `Fecha` | Ordenado temporal | Fechas de abril 2026 | `to_datetime(..., errors='coerce').notna()` | Coerción a `NaT`; registrar anomalías si aparecen | Archivo crudo Excel |
-| `hora_int` | `Hora` | Ordenado temporal cíclico | Entero de 0 a 23 | `between(0, 23)` | Imputar 0 cuando no sea parseable | Derivado de `Hora` |
+| `hora` | `Hora` | Ordenado temporal cíclico | Entero de 0 a 23 | `between(0, 23)` | Imputar 0 cuando no sea parseable | Derivado de `Hora` |
 | `zona` | `Zona` | Categórico nominal | `Centro`, `Tonalá`, `Tlaquepaque`, `Zapopan` | `isin(catalogo_zonas)` | Marcar como `Desconocida` en capas analíticas si aplica | Archivo crudo Excel |
 | `tipo_incidente` | `Tipo_Incidente` | Categórico nominal | Taxonomía operacional de incidentes | `notna()` | Conservar como faltante y reportar en auditoría | Archivo crudo Excel |
 | `severidad` | `Severidad` | Ordenado ordinal | `Baja` < `Media` < `Alta` | `isin(['Baja','Media','Alta'])` | Convertir a categórica ordenada; faltantes se conservan | Archivo crudo Excel |
@@ -24,13 +24,13 @@ Este codebook documenta variables del dataset curado generado por `src/clean.py`
 
 | Tabla | Campo | Descripción |
 |---|---|---|
-| `dim_tiempo.parquet` | `date`, `year`, `month`, `day` | Calendario derivado del rango observado en `fecha`. |
-| `dim_zona.parquet` | `zona`, `zona_id` | Catálogo de zonas observadas para modelado estrella. |
+| `dim_tiempo.parquet` | `fecha`, `anio`, `mes`, `dia` | Calendario derivado del rango observado en `fecha` de hechos; clave de join con `Fct_Incidentes[fecha]`. |
+| `dim_zona.parquet` | `zona`, `id_zona`, `poblacion` | Catálogo de zonas observadas con población INEGI 2020 (proxy de exposición para tasas normalizadas); clave de join con `Fct_Incidentes[zona]`. |
 
 ## Reglas de calidad mínimas
 
 1. `fct_incidentes.parquet` debe existir y contener al menos las 12 columnas canónicas documentadas.
 2. No deben existir coordenadas fuera del bounding box de ZMG.
 3. `retraso_min` debe permanecer dentro del rango [0, 240].
-4. `hora_int` debe estar en [0, 23].
+4. `hora` debe estar en [0, 23].
 5. Cualquier desviación debe registrarse en `docs/anomaly_report.md` (F3-04).

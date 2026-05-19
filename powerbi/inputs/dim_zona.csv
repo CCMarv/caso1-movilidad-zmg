@@ -1,5 +1,5 @@
-zona,zona_id
-Tlaquepaque,1
-Tonala,2
-Zapopan,3
-Centro,4
+zona,id_zona,poblacion
+Tlaquepaque,1,687127
+Tonala,2,569913
+Zapopan,3,1476491
+Centro,4,1385629

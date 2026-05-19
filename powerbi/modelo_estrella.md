@@ -8,8 +8,13 @@
 ## Claves y reglas
 - PK hechos: `id_reporte`
 - Relacion principal: `Dim_Zona[zona] (1) -> (N) Fct_Incidentes[zona]`
-- Relacion temporal recomendada: derivar `fecha` en `Dim_Tiempo[date]` y enlazar 1:N
+- Relacion temporal recomendada: `Dim_Tiempo[fecha] (1) -> (N) Fct_Incidentes[fecha]`
 - Direccion de filtro: `Single` (dimension a hechos)
+
+## Columnas por tabla
+- `Fct_Incidentes`: `id_reporte`, `fecha`, `hora`, `zona`, `tipo_incidente`, `severidad`, `retraso_min`, `latitud`, `longitud`, `clima`, `estado`, `fuente`.
+- `Dim_Tiempo`: `fecha`, `anio`, `mes`, `dia`.
+- `Dim_Zona`: `zona`, `id_zona`, `poblacion` (INEGI 2020, soporta `Tasa Incidentes x 1000 Hab`).
 
 ## Politicas
 1. Power BI consume solo datos curados.

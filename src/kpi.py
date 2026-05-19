@@ -25,7 +25,7 @@ def kpi_hora_clima(fct: pd.DataFrame) -> pd.DataFrame:
     if fct.empty:
         return pd.DataFrame()
     mat = (
-        fct.groupby(["hora_int", "clima"], observed=True)
+        fct.groupby(["hora", "clima"], observed=True)
         .size()
         .unstack(fill_value=0)
     )

@@ -8,7 +8,7 @@ Incidentes con Retraso :=
 CALCULATE([Total Incidentes], Fct_Incidentes[retraso_min] > 0)
 
 Incidentes en Hora Pico :=
-CALCULATE([Total Incidentes], Fct_Incidentes[hora_int] IN {7,8,13,14,15,18,19,20})
+CALCULATE([Total Incidentes], Fct_Incidentes[hora] IN {7,8,13,14,15,18,19,20})
 
 % Hora Pico := DIVIDE([Incidentes en Hora Pico], [Total Incidentes], 0)
 

@@ -21,7 +21,7 @@ Estado real actual de cada tarjeta según los artefactos presentes en el reposit
 | 3 | F3-02 | Completada | `outputs/figuras_eda/` ya contiene `01_hist_hora.png`, `02_kde_severidad.png`, `03_clima_falla.png` y `04_heatmap_zona_hora.png`. |
 | 3 | F3-03 | Completada | `outputs/tablas_kpi/` ya contiene `puntos_criticos_semaforos.csv` y `asociacion_clima.csv` exportados desde EDA. |
 | 3 | F3-04 | Completada | `docs/anomaly_report.md` ya registra reglas, hallazgos y trazabilidad de limpieza para la corrida EDA. |
-| 4 | F4-01 | En progreso | `powerbi/Caso1.pbip`, `powerbi/Caso1.Report/definition.pbir` y `powerbi/Caso1.SemanticModel/definition.pbism` dejan el proyecto listo para abrir en Power BI Desktop; pendiente materializar el `.pbix` allí. |
+| 4 | F4-01 | Pendiente | `powerbi/README_PBIP.md` documenta el flujo oficial Save As Project; pendiente que el ejecutor materialice `Caso1.pbip` desde Power BI Desktop con los CSV de `powerbi/inputs/`. Esqueleto previo (commits c98d587/51a2823/6dad468) fue removido por violar el esquema PBIP de Microsoft. |
 | 4 | F4-02 | Completada | `powerbi/relaciones_modelo.md` define relaciones 1:N, dirección de filtro y validaciones. |
 | 4 | F4-03 | Completada | `powerbi/dax_measures.md` ya incluye medidas DAX del bloque 1 y 2. |
 | 4 | F4-04 | Completada | `powerbi/dax_measures.md` ya incluye medidas DAX del bloque 3, 4 y 5. |

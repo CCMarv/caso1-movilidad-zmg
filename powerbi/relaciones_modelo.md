@@ -4,7 +4,7 @@
 | Desde (Dimension) | Hacia (Hechos) | Cardinalidad | Direccion |
 |---|---|---|---|
 | `Dim_Zona[zona]` | `Fct_Incidentes[zona]` | 1:N | Single |
-| `Dim_Tiempo[date]` | `Fct_Incidentes[fecha]` | 1:N | Single |
+| `Dim_Tiempo[fecha]` | `Fct_Incidentes[fecha]` | 1:N | Single |
 
 ## Validaciones
 1. No debe existir ambiguedad de rutas de filtro.
