@@ -21,15 +21,15 @@ Estado real actual de cada tarjeta según los artefactos presentes en el reposit
 | 3 | F3-02 | Completada | `outputs/figuras_eda/` ya contiene `01_hist_hora.png`, `02_kde_severidad.png`, `03_clima_falla.png` y `04_heatmap_zona_hora.png`. |
 | 3 | F3-03 | Completada | `outputs/tablas_kpi/` ya contiene `puntos_criticos_semaforos.csv` y `asociacion_clima.csv` exportados desde EDA. |
 | 3 | F3-04 | Completada | `docs/anomaly_report.md` ya registra reglas, hallazgos y trazabilidad de limpieza para la corrida EDA. |
-| 4 | F4-01 | Pendiente | `powerbi/` solo contiene `.gitkeep`; no hay modelo ni `.pbix`. |
-| 4 | F4-02 | Pendiente | No hay artefacto de relaciones del modelo de datos. |
-| 4 | F4-03 | Pendiente | No hay medidas DAX registradas en el repo. |
-| 4 | F4-04 | Pendiente | No hay bloque 3, 4 y 5 de medidas DAX documentado. |
-| 4 | F4-05 | Pendiente | No hay bloque 6 y 7 de medidas DAX documentado. |
-| 4 | F4-06 | Pendiente | No existe página 1 del dashboard en el repo. |
-| 4 | F4-07 | Pendiente | No existe página 2 del dashboard en el repo. |
-| 4 | F4-08 | Pendiente | No existe página 3 del dashboard en el repo. |
-| 4 | F4-09 | Pendiente | No hay checklist visual ni auditoría final registrada. |
+| 4 | F4-01 | En progreso | `powerbi/modelo_estrella.md` documenta el modelo objetivo; pendiente materializar `.pbix` en Power BI Desktop. |
+| 4 | F4-02 | Completada | `powerbi/relaciones_modelo.md` define relaciones 1:N, dirección de filtro y validaciones. |
+| 4 | F4-03 | Completada | `powerbi/dax_measures.md` ya incluye medidas DAX del bloque 1 y 2. |
+| 4 | F4-04 | Completada | `powerbi/dax_measures.md` ya incluye medidas DAX del bloque 3, 4 y 5. |
+| 4 | F4-05 | Completada | `powerbi/dax_measures.md` ya incluye medidas DAX del bloque 6 y 7. |
+| 4 | F4-06 | En progreso | `powerbi/pagina_1_diagnostico_zmg.md` define el diseño; pendiente implementación visual en `.pbix`. |
+| 4 | F4-07 | En progreso | `powerbi/pagina_2_patrones_operativos.md` define el diseño; pendiente implementación visual en `.pbix`. |
+| 4 | F4-08 | En progreso | `powerbi/pagina_3_recomendacion.md` define el diseño; pendiente implementación visual en `.pbix`. |
+| 4 | F4-09 | Completada | `powerbi/checklist_data_ink_lie_factor.md` registra checklist de auditoría visual y de sesgo. |
 | 5 | F5-01 | Pendiente | `data/geo/` está vacío. |
 | 5 | F5-02 | Pendiente | No hay mapa estático Python ni archivo geográfico exportado. |
 | 5 | F5-03 | Pendiente | No existe visual geográfico interactivo en Power BI. |
