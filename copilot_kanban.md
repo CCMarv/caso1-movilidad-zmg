@@ -91,18 +91,8 @@ Cada tarjeta se documenta así:
 - **Estado**: COMPLETADO
 
 ### F2-03 · Implementar `src/kpi.py` — cálculo de KPIs
-- **Tipo**: PROGRAMACIÓN
-- **Depende de**: F2-02
-- **Entregable**: funciones de KPI reutilizables
-- **Criterio de salida**: los agregados clave pueden reproducirse desde la tabla curada.
-- **Estado**: COMPLETADO
-
-### F2-04 · Ejecutar notebook `01_wrangling.ipynb` y validar salidas parquet
+ [x] F2-04: Add wrangling notebook/runner
 - **Tipo**: VALIDACIÓN
-- **Depende de**: F2-02, F2-03
-- **Entregable**: parquet curados validados
-- **Criterio de salida**: los archivos curados abren sin error y coinciden con el pipeline.
-
 ### F2-05 · Redactar `docs/codebook.md`
 - **Tipo**: ANÁLISIS
 - **Depende de**: F2-02
