@@ -49,11 +49,7 @@ En `Model view`, crear relaciones 1:N según las claves y direcciones de filtro 
 
 ### 3. Capturar las medidas DAX
 
-En `Report view > Modeling > New measure`, capturar todas las medidas de [dax_measures.md](dax_measures.md), organizadas en bloques 1 a 7:
-
-- Bloques 1 y 2: [dax_bloque_1_2.md](dax_bloque_1_2.md)
-- Bloques 3 a 5: [dax_bloque_3_5.md](dax_bloque_3_5.md)
-- Bloques 6 y 7: [dax_bloque_6_7.md](dax_bloque_6_7.md)
+En `Report view > Modeling > New measure`, capturar las 23 medidas desde [dax_medidas.html](dax_medidas.html) (abrir en navegador y usar el botón **Copiar** de cada recuadro). El orden recomendado es: bloque 1-2 → 3-5 → 6-7, ya que existen dependencias entre medidas.
 
 ### 4. Construir las 3 páginas del dashboard
 

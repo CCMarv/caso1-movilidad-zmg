@@ -1,0 +1,60 @@
+table dim_tiempo
+	lineageTag: 26b6da1d-846c-4f91-b9f2-59aa58612ad7
+
+	column fecha
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 2a27fbf4-cb3b-409b-967a-0cc411f3935e
+		summarizeBy: none
+		sourceColumn: fecha
+
+		variation Variación
+			isDefault
+			relationship: ece447a2-b6e2-4e2c-b48e-f5a0e06608e9
+			defaultHierarchy: LocalDateTable_3f0f62ca-2a95-42ea-affc-dd9dddad31d4.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column anio
+		dataType: int64
+		formatString: 0
+		lineageTag: c9d831c6-7e37-4bb2-bf8e-96c61e22260e
+		summarizeBy: sum
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = Automatic
+
+	column mes
+		dataType: int64
+		formatString: 0
+		lineageTag: 0ab8d849-2a83-4f4e-88fc-c3de74849f30
+		summarizeBy: sum
+		sourceColumn: mes
+
+		annotation SummarizationSetBy = Automatic
+
+	column dia
+		dataType: int64
+		formatString: 0
+		lineageTag: 3d199516-c2d1-43ae-b6c0-d36b509f8d7b
+		summarizeBy: sum
+		sourceColumn: dia
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_tiempo = m
+		mode: import
+		source =
+				let
+				  Origen = Csv.Document(File.Contents("C:\Users\marv2\OneDrive\Documentos\GitHub\caso1-movilidad-zmg\powerbi\inputs\dim_tiempo.csv"), [Delimiter = ",", Columns = 4, QuoteStyle = QuoteStyle.None]),
+				  #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				  #"Tipo de columna cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos", {{"fecha", type date}, {"anio", Int64.Type}, {"mes", Int64.Type}, {"dia", Int64.Type}}, "es")
+				in
+				  #"Tipo de columna cambiado"
+
+	changedProperty = Name
+
+	annotation PBI_ResultType = Table
+

@@ -1,6 +1,5 @@
-# DAX Bloque 1 y 2 (F4-03)
-
-```dax
+// Le damos la bienvenida a la vista de consultas DAX. Obtenga más información sobre las consultas DAX en https://aka.ms/dax-queries.
+// Haga clic con el botón derecho en tablas, columnas o medidas en el panel de datos para acceder a consultas rápidas o pida ayuda a Copilot para escribir DAX.
 Total Incidentes := COUNTROWS(Fct_Incidentes)
 
 Incidentes con Retraso :=
@@ -16,4 +15,4 @@ Retraso Mediano (min) := MEDIAN(Fct_Incidentes[retraso_min])
 Retraso P90 (min) := PERCENTILEX.INC(Fct_Incidentes, Fct_Incidentes[retraso_min], 0.90)
 Retraso Maximo (min) := MAX(Fct_Incidentes[retraso_min])
 Retraso Total (h) := DIVIDE(SUM(Fct_Incidentes[retraso_min]), 60)
-```
+DAX 

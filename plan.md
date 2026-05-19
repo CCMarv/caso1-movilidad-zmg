@@ -147,7 +147,7 @@ caso1_movilidad_zmg/
 │   └── tablas_kpi/
 ├── powerbi/
 │   ├── dashboard.pbix
-│   └── dax_measures.md
+│   └── dax_medidas.html
 ├── README.md
 └── requirements.txt
 ```

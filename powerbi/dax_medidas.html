@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Medidas DAX - Caso 1 Movilidad ZMG</title>
+<style>
+  :root {
+    --bg: #f7f7f9;
+    --card: #ffffff;
+    --border: #d9dce1;
+    --text: #1f2328;
+    --muted: #6b7280;
+    --accent: #0b6fbf;
+    --accent-hover: #095494;
+    --ok: #1f7a3d;
+    --code-bg: #0f172a;
+    --code-fg: #e6edf3;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 32px 16px 64px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+  }
+  main {
+    max-width: 880px;
+    margin: 0 auto;
+  }
+  h1 {
+    font-size: 1.6rem;
+    margin: 0 0 4px;
+  }
+  .lead {
+    color: var(--muted);
+    margin: 0 0 8px;
+  }
+  .instructions {
+    background: #eef4fb;
+    border: 1px solid #c7dcef;
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin: 16px 0 32px;
+    font-size: 0.92rem;
+  }
+  .instructions ol { margin: 6px 0 0 20px; padding: 0; }
+  .prereq {
+    background: #fff8e1;
+    border-left: 4px solid #f5b400;
+    padding: 10px 14px;
+    border-radius: 4px;
+    margin: 0 0 16px;
+    font-size: 0.88rem;
+  }
+  .prereq strong { color: #8a6300; }
+  h2 {
+    font-size: 1.15rem;
+    margin: 32px 0 12px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--border);
+  }
+  .table-badge {
+    display: inline-block;
+    background: #e5edf6;
+    color: #0b4870;
+    padding: 1px 8px;
+    border-radius: 10px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    margin-left: 8px;
+    font-family: "Cascadia Code", "Consolas", monospace;
+    vertical-align: middle;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 0 0 14px;
+    overflow: hidden;
+  }
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 14px;
+    background: #fafbfc;
+    border-bottom: 1px solid var(--border);
+  }
+  .card-title {
+    font-weight: 600;
+    font-size: 0.95rem;
+  }
+  .card-title .idx {
+    color: var(--muted);
+    font-weight: 400;
+    margin-right: 6px;
+  }
+  button.copy {
+    background: var(--accent);
+    color: white;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: background 0.15s;
+    font-family: inherit;
+  }
+  button.copy:hover { background: var(--accent-hover); }
+  button.copy.copied { background: var(--ok); }
+  pre {
+    margin: 0;
+    padding: 14px 16px;
+    background: var(--code-bg);
+    color: var(--code-fg);
+    font-family: "Cascadia Code", "Consolas", "Courier New", monospace;
+    font-size: 0.88rem;
+    line-height: 1.45;
+    overflow-x: auto;
+    white-space: pre;
+  }
+</style>
+</head>
+<body>
+<main>
+
+  <h1>Medidas DAX - Caso 1 Movilidad ZMG</h1>
+  <p class="lead">23 medidas listas para pegar en Power BI Desktop.</p>
+
+  <div class="instructions">
+    <strong>Cómo usar</strong>
+    <ol>
+      <li>En Power BI Desktop, abre el panel <strong>Datos</strong> (lado derecho).</li>
+      <li>Para cada medida: haz <strong>clic derecho sobre la tabla indicada en su recuadro</strong> (badge <span class="table-badge">Fct_Incidentes</span>) → <strong>Nueva medida</strong>.</li>
+      <li>Pulsa <strong>Copiar</strong>, pega el contenido en la barra de fórmulas y presiona <kbd>Enter</kbd>.</li>
+      <li>Respeta el orden: Bloque 1-2 → 3-5 → 6-7 (existen dependencias entre medidas).</li>
+      <li><strong>Importante:</strong> todas las medidas deben crearse sobre la tabla <code>Fct_Incidentes</code>, aunque algunas referencien columnas de <code>Dim_Zona</code>. Esto las mantiene agrupadas en un único folder de medidas.</li>
+    </ol>
+  </div>
+
+  <h2>Bloque 1 y 2 - Indicadores base (F4-03)</h2>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title"><span class="idx">1.</span>Total Incidentes</div>
+      <button class="copy" type="button">Copiar</button>
+    </div>
+    <pre>Total Incidentes = COUNTROWS(Fct_Incidentes)</pre>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title"><span class="idx">2.</span>Incidentes con Retraso</div>
+      <button class="copy" type="button">Copiar</button>
+    </div>
+    <pre>Incidentes con Retraso =
+CALCULATE([Total Incidentes], Fct_Incidentes[retraso_min] &gt; 0)</pre>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title"><span class="idx">3.</span>Incidentes en Hora Pico</div>
+      <button class="copy" type="button">Copiar</button>
+    </div>
+    <pre>Incidentes en Hora Pico =
+CALCULATE([Total Incidentes], Fct_Incidentes[hora] IN {7,8,13,14,15,18,19,20})</pre>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title"><span class="idx">4.</span>% Hora Pico</div>
+      <button class="copy" type="button">Copiar</button>
+    </div>
+    <pre>% Hora Pico = DIVIDE([Incidentes en Hora Pico], [Total Incidentes], 0)</pre>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title"><span class="idx">5.</span>Retraso Promedio (min)</div>
+      <button class="copy" type="button">Copiar</button>
+    </div>
+    <pre>Retraso Promedio (min) = AVERAGE(Fct_Incidentes[retraso_min])</pre>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title"><span class="idx">6.</span>Retraso Mediano (min)</div>
+      <button class="copy" type="button">Copiar</button>
+    </div>
+    <pre>Retraso Mediano (min) = MEDIAN(Fct_Incidentes[retraso_min])</pre>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title"><span class="idx">7.</span>Retraso P90 (min)</div>
+      <button class="copy" type="button">Copiar</button>
+    </div>
+    <pre>Retraso P90 (min) =
+PERCENTILEX.INC(Fct_Incidentes, Fct_Incidentes[retraso_min], 0.90)</pre>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title"><span class="idx">8.</span>Retraso Maximo (min)</div>
+      <button class="copy" type="button">Copiar</button>
+    </div>
+    <pre>Retraso Maximo (min) = MAX(Fct_Incidentes[retraso_min])</pre>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title"><span class="idx">9.</span>Retraso Total (h)</div>
+      <button class="copy" type="button">Copiar</button>
+    </div>
+    <pre>Retraso Total (h) = DIVIDE(SUM(Fct_Incidentes[retraso_min]), 60)</pre>
+  </div>
+
+  <h2>Bloque 3, 4 y 5 - Comparativos y contextuales (F4-04)</h2>
+
+  <div class="prereq">
+    <strong>Requisito previo:</strong> deben existir ya las medidas <code>Total Incidentes</code> y <code>Retraso Promedio (min)</code> del bloque 1 y 2.
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title"><span class="idx">10.</span>Retraso Promedio ZMG</div>
+      <button class="copy" type="button">Copiar</button>
+    </div>
+    <pre>Retraso Promedio ZMG =
+CALCULATE([Retraso Promedio (min)], REMOVEFILTERS(Dim_Zona))</pre>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title"><span class="idx">11.</span>Delta Retraso vs ZMG</div>
+      <button class="copy" type="button">Copiar</button>
+    </div>
+    <pre>Delta Retraso vs ZMG = [Retraso Promedio (min)] - [Retraso Promedio ZMG]</pre>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title"><span class="idx">12.</span>% Desviacion vs ZMG</div>
+      <button class="copy" type="button">Copiar</button>
+    </div>
+    <pre>% Desviacion vs ZMG = DIVIDE([Delta Retraso vs ZMG], [Retraso Promedio ZMG], 0)</pre>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title"><span class="idx">13.</span>Incidentes en Lluvia</div>
+      <button class="copy" type="button">Copiar</button>
+    </div>
+    <pre>Incidentes en Lluvia =
+CALCULATE([Total Incidentes], Fct_Incidentes[clima] = "Lluvia")</pre>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title"><span class="idx">14.</span>Tasa Incidentes en Lluvia</div>
+      <button class="copy" type="button">Copiar</button>
+    </div>
+    <pre>Tasa Incidentes en Lluvia = DIVIDE([Incidentes en Lluvia], [Total Incidentes], 0)</pre>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title"><span class="idx">15.</span>Fallas de Infraestructura</div>
+      <button class="copy" type="button">Copiar</button>
+    </div>
+    <pre>Fallas de Infraestructura =
+CALCULATE(
+    [Total Incidentes],
+    CONTAINSSTRING(Fct_Incidentes[tipo_incidente], "Semaforo") || CONTAINSSTRING(Fct_Incidentes[tipo_incidente], "Bache")
+)</pre>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title"><span class="idx">16.</span>Tasa Falla por Clima</div>
+      <button class="copy" type="button">Copiar</button>
+    </div>
+    <pre>Tasa Falla por Clima = DIVIDE([Fallas de Infraestructura], [Total Incidentes], 0)</pre>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title"><span class="idx">17.</span>Tasa Falla en Lluvia</div>
+      <button class="copy" type="button">Copiar</button>
+    </div>
+    <pre>Tasa Falla en Lluvia =
+CALCULATE([Tasa Falla por Clima], Fct_Incidentes[clima] = "Lluvia")</pre>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title"><span class="idx">18.</span>Tasa Falla en No-Lluvia</div>
+      <button class="copy" type="button">Copiar</button>
+    </div>
+    <pre>Tasa Falla en No-Lluvia =
+CALCULATE([Tasa Falla por Clima], Fct_Incidentes[clima] &lt;&gt; "Lluvia")</pre>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title"><span class="idx">19.</span>Incremento Falla por Lluvia (%)</div>
+      <button class="copy" type="button">Copiar</button>
+    </div>
+    <pre>Incremento Falla por Lluvia (%) =
+DIVIDE([Tasa Falla en Lluvia] - [Tasa Falla en No-Lluvia], [Tasa Falla en No-Lluvia], 0)</pre>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title"><span class="idx">20.</span>Tasa Incidentes x 1000 Hab</div>
+      <button class="copy" type="button">Copiar</button>
+    </div>
+    <pre>Tasa Incidentes x 1000 Hab =
+DIVIDE([Total Incidentes], SUM(Dim_Zona[poblacion]), 0) * 1000</pre>
+  </div>
+
+  <h2>Bloque 6 y 7 - Índices compuestos (F4-05)</h2>
+
+  <div class="prereq">
+    <strong>Requisito previo:</strong> deben existir ya las medidas de los bloques 1-5, especialmente <code>Total Incidentes</code>, <code>Retraso Promedio (min)</code> y <code>Delta Retraso vs ZMG</code>.
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title"><span class="idx">21.</span>Indice de Severidad Ponderada</div>
+      <button class="copy" type="button">Copiar</button>
+    </div>
+    <pre>Indice de Severidad Ponderada =
+SUMX(
+    Fct_Incidentes,
+    SWITCH(Fct_Incidentes[severidad], "Baja", 1, "Media", 2, "Alta", 3, 0)
+)</pre>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title"><span class="idx">22.</span>Indice de Criticidad</div>
+      <button class="copy" type="button">Copiar</button>
+    </div>
+    <pre>Indice de Criticidad =
+VAR _retraso_norm =
+    DIVIDE(
+        [Retraso Promedio (min)],
+        MAXX(ALL(Dim_Zona), [Retraso Promedio (min)]),
+        0
+    )
+VAR _volumen_norm =
+    DIVIDE(
+        [Total Incidentes],
+        MAXX(ALL(Dim_Zona), [Total Incidentes]),
+        0
+    )
+RETURN (_retraso_norm * 0.6) + (_volumen_norm * 0.4)</pre>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title"><span class="idx">23.</span>Es Zona Critica</div>
+      <button class="copy" type="button">Copiar</button>
+    </div>
+    <pre>Es Zona Critica =
+IF(
+    [Delta Retraso vs ZMG] &gt; 0 && [Total Incidentes] &gt; AVERAGEX(ALL(Dim_Zona), [Total Incidentes]),
+    "Critica",
+    "Estandar"
+)</pre>
+  </div>
+
+</main>
+
+<script>
+  // Inyecta el badge de tabla destino en cada recuadro.
+  // Todas las medidas viven en Fct_Incidentes (ver nota 5 de las instrucciones).
+  const TABLA_DESTINO = 'Fct_Incidentes';
+  document.querySelectorAll('.card .card-title').forEach(title => {
+    const badge = document.createElement('span');
+    badge.className = 'table-badge';
+    badge.title = 'Crear esta medida en la tabla indicada';
+    badge.textContent = TABLA_DESTINO;
+    title.appendChild(badge);
+  });
+
+  document.querySelectorAll('.card').forEach(card => {
+    const btn = card.querySelector('button.copy');
+    const pre = card.querySelector('pre');
+    btn.addEventListener('click', async () => {
+      const text = pre.innerText;
+      try {
+        await navigator.clipboard.writeText(text);
+      } catch (e) {
+        // Fallback para entornos sin permiso de Clipboard API
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+      }
+      const original = btn.textContent;
+      btn.textContent = 'Copiado';
+      btn.classList.add('copied');
+      setTimeout(() => {
+        btn.textContent = original;
+        btn.classList.remove('copied');
+      }, 1400);
+    });
+  });
+</script>
+
+</body>
+</html>

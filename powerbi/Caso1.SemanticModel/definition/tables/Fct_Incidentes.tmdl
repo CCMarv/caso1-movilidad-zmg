@@ -1,0 +1,275 @@
+table Fct_Incidentes
+	lineageTag: 71af4ae1-a613-447d-bae5-6b2add0eac20
+
+	measure 'Total Incidentes' = COUNTROWS(Fct_Incidentes)
+		formatString: 0
+		lineageTag: 87f78602-8a86-4c74-841a-068f23d39fa2
+
+	measure 'Incidentes con Retraso' =
+			
+			CALCULATE([Total Incidentes], Fct_Incidentes[retraso_min] > 0)
+		formatString: 0
+		lineageTag: 697184fa-3edd-4633-93e8-5a03414c504d
+
+	measure 'Incidentes en Hora Pico' =
+			
+			CALCULATE([Total Incidentes], Fct_Incidentes[hora] IN {7,8,13,14,15,18,19,20})
+		formatString: 0
+		lineageTag: 9a90b9a4-c96b-4777-8aac-d8aa7d933f56
+
+	measure '% Hora Pico' = DIVIDE([Incidentes en Hora Pico], [Total Incidentes], 0)
+		lineageTag: 41f5c3c4-02a2-43db-a367-ad9da16a87cc
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Retraso Promedio (min)' = AVERAGE(Fct_Incidentes[retraso_min])
+		lineageTag: c6655538-4e0a-4b44-8bbd-1141b1d04ff1
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Retraso Mediano (min)' = MEDIAN(Fct_Incidentes[retraso_min])
+		lineageTag: fbebb1a7-f437-4591-ba96-30bae65f31f0
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Retraso P90 (min)' =
+			
+			PERCENTILEX.INC(Fct_Incidentes, Fct_Incidentes[retraso_min], 0.90)
+		lineageTag: 5ec11825-8f0c-4496-95b3-38e7ace55b3b
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Retraso Maximo (min)' = MAX(Fct_Incidentes[retraso_min])
+		formatString: 0
+		lineageTag: cad76f57-92d9-4045-9b22-307df7ed0e10
+
+	measure 'Retraso Total (h)' = DIVIDE(SUM(Fct_Incidentes[retraso_min]), 60)
+		lineageTag: b156a4a9-0f95-44b0-99cd-52ab3d8cc644
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Retraso Promedio ZMG' =
+			
+			CALCULATE([Retraso Promedio (min)], REMOVEFILTERS(Dim_Zona))
+		lineageTag: d38cf125-c279-4cfd-9627-4eed66ff6ba0
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Delta Retraso vs ZMG' = [Retraso Promedio (min)] - [Retraso Promedio ZMG]
+		lineageTag: b76cad31-10c6-49ca-800b-6596bb66ff18
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure '% Desviacion vs ZMG' = DIVIDE([Delta Retraso vs ZMG], [Retraso Promedio ZMG], 0)
+		lineageTag: 72954386-53df-4d0c-87f4-b553be41fa99
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Incidentes en Lluvia' =
+			
+			CALCULATE([Total Incidentes], Fct_Incidentes[clima] = "Lluvia")
+		formatString: 0
+		lineageTag: 19abe192-fc5e-41ef-81ac-119e51c4f67c
+
+	measure 'Tasa Incidentes en Lluvia' = DIVIDE([Incidentes en Lluvia], [Total Incidentes], 0)
+		lineageTag: 158e78cc-e121-4e11-8f8d-9f981e505f18
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Fallas de Infraestructura' =
+			
+			CALCULATE(
+			    [Total Incidentes],
+			    CONTAINSSTRING(Fct_Incidentes[tipo_incidente], "Semaforo") || CONTAINSSTRING(Fct_Incidentes[tipo_incidente], "Bache")
+			)
+		formatString: 0
+		lineageTag: 9b1613d2-b5d4-4d18-b536-aa0038800026
+
+	measure 'Tasa Falla por Clima' = DIVIDE([Fallas de Infraestructura], [Total Incidentes], 0)
+		lineageTag: f4319689-44a4-4ef9-b9a7-172a465b13cc
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Tasa Falla en Lluvia' =
+			
+			CALCULATE([Tasa Falla por Clima], Fct_Incidentes[clima] = "Lluvia")
+		lineageTag: 246ead1a-14dc-4075-8849-b1abd1eb27f7
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Tasa Falla en No-Lluvia' =
+			
+			CALCULATE([Tasa Falla por Clima], Fct_Incidentes[clima] <> "Lluvia")
+		lineageTag: 34d855bc-74aa-45d1-98d0-167c81c05aac
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Incremento Falla por Lluvia (%)' =
+			
+			DIVIDE([Tasa Falla en Lluvia] - [Tasa Falla en No-Lluvia], [Tasa Falla en No-Lluvia], 0)
+		lineageTag: a74fc6ed-c160-4905-917d-4b78065aa2d2
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Tasa Incidentes x 1000 Hab' =
+			
+			DIVIDE([Total Incidentes], SUM(Dim_Zona[poblacion]), 0) * 1000
+		lineageTag: d72ddf86-11a1-428f-a6ce-d03459d96ba0
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Indice de Severidad Ponderada' =
+			
+			SUMX(
+			    Fct_Incidentes,
+			    SWITCH(Fct_Incidentes[severidad], "Baja", 1, "Media", 2, "Alta", 3, 0)
+			)
+		formatString: 0
+		lineageTag: d4c33821-ab8b-4b35-854c-b71c2b815026
+
+	measure 'Indice de Criticidad' =
+			
+			VAR _retraso_norm =
+			    DIVIDE(
+			        [Retraso Promedio (min)],
+			        MAXX(ALL(Dim_Zona), [Retraso Promedio (min)]),
+			        0
+			    )
+			VAR _volumen_norm =
+			    DIVIDE(
+			        [Total Incidentes],
+			        MAXX(ALL(Dim_Zona), [Total Incidentes]),
+			        0
+			    )
+			RETURN (_retraso_norm * 0.6) + (_volumen_norm * 0.4)
+		lineageTag: 2c29c9a7-bf77-4443-b8bb-1897e0f1bc97
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Es Zona Critica' =
+			
+			IF(
+			    [Delta Retraso vs ZMG] > 0 && [Total Incidentes] > AVERAGEX(ALL(Dim_Zona), [Total Incidentes]),
+			    "Critica",
+			    "Estandar"
+			)
+		lineageTag: d57437ce-cedb-414f-bcfd-ca9101701cfb
+
+	column id_reporte
+		dataType: int64
+		formatString: 0
+		lineageTag: 33626455-11a8-4a9b-a13c-53d99025c1f2
+		summarizeBy: sum
+		sourceColumn: id_reporte
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: b2501242-8d97-4ee0-a727-3cd970e19a1b
+		summarizeBy: none
+		sourceColumn: fecha
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column hora
+		dataType: int64
+		formatString: 0
+		lineageTag: 7491010c-6385-4f01-aa1f-b26fe0a5fd9a
+		summarizeBy: sum
+		sourceColumn: hora
+
+		annotation SummarizationSetBy = Automatic
+
+	column zona
+		dataType: string
+		lineageTag: 8e534293-dc02-48fb-af0c-278a00b6bf84
+		summarizeBy: none
+		sourceColumn: zona
+
+		annotation SummarizationSetBy = Automatic
+
+	column tipo_incidente
+		dataType: string
+		lineageTag: 3f99c646-a8c6-40a7-aa40-84eb5eac338d
+		summarizeBy: none
+		sourceColumn: tipo_incidente
+
+		annotation SummarizationSetBy = Automatic
+
+	column severidad
+		dataType: string
+		lineageTag: 42b373e4-7b72-4282-ac47-dfdfb7fd67cd
+		summarizeBy: none
+		sourceColumn: severidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column retraso_min
+		dataType: int64
+		formatString: 0
+		lineageTag: 429902a1-d1e9-422a-8af3-4535f7d826c9
+		summarizeBy: sum
+		sourceColumn: retraso_min
+
+		annotation SummarizationSetBy = Automatic
+
+	column latitud
+		dataType: int64
+		formatString: 0
+		lineageTag: a96f6a8d-12eb-40d3-8d45-2f69d2c3dcd8
+		summarizeBy: sum
+		sourceColumn: latitud
+
+		annotation SummarizationSetBy = Automatic
+
+	column longitud
+		dataType: int64
+		formatString: 0
+		lineageTag: 3817a6d8-e3b0-4831-a5ce-48efb0c76189
+		summarizeBy: sum
+		sourceColumn: longitud
+
+		annotation SummarizationSetBy = Automatic
+
+	column clima
+		dataType: string
+		lineageTag: 3c45a31c-71c8-4bd2-8864-eda5cccc97df
+		summarizeBy: none
+		sourceColumn: clima
+
+		annotation SummarizationSetBy = Automatic
+
+	column estado
+		dataType: string
+		lineageTag: 484fde65-98e4-4025-80c7-b10e67590af8
+		summarizeBy: none
+		sourceColumn: estado
+
+		annotation SummarizationSetBy = Automatic
+
+	column fuente
+		dataType: string
+		lineageTag: d044a054-93c2-4dfa-85f1-6bafd84064c5
+		summarizeBy: none
+		sourceColumn: fuente
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Fct_Incidentes = m
+		mode: import
+		source =
+				let
+				  Origen = Csv.Document(File.Contents("C:\Users\marv2\OneDrive\Documentos\GitHub\caso1-movilidad-zmg\powerbi\inputs\fct_incidentes.csv"), [Delimiter = ",", Columns = 12, Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+				  #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				  #"Tipo de columna cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos", {{"id_reporte", Int64.Type}, {"fecha", type date}, {"hora", Int64.Type}, {"zona", type text}, {"tipo_incidente", type text}, {"severidad", type text}, {"retraso_min", Int64.Type}, {"latitud", Int64.Type}, {"longitud", Int64.Type}, {"clima", type text}, {"estado", type text}, {"fuente", type text}}, "es")
+				in
+				  #"Tipo de columna cambiado"
+
+	changedProperty = Name
+
+	annotation PBI_ResultType = Table
+

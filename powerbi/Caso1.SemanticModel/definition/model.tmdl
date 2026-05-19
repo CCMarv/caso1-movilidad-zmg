@@ -1,0 +1,22 @@
+model Model
+	culture: es-MX
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: es-MX
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["dim_zona","dim_tiempo","Fct_Incidentes"]
+
+annotation PBI_ProTooling = ["DaxQueryView_Desktop","DevMode"]
+
+ref table dim_zona
+ref table dim_tiempo
+ref table DateTableTemplate_c6dc91e3-5135-4cb1-814a-d1ee16b6a436
+ref table LocalDateTable_3f0f62ca-2a95-42ea-affc-dd9dddad31d4
+ref table Fct_Incidentes
+
+ref cultureInfo es-MX
+

@@ -1,0 +1,41 @@
+table dim_zona
+	lineageTag: f6d1a314-dbc1-47f4-896b-01884d01e5c0
+
+	column zona
+		dataType: string
+		lineageTag: 3eba1033-2cc1-4c87-a0be-e95724e50b1c
+		summarizeBy: none
+		sourceColumn: zona
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_zona
+		dataType: int64
+		formatString: 0
+		lineageTag: c09b70fb-d950-4413-a2d7-034191acb495
+		summarizeBy: none
+		sourceColumn: id_zona
+
+		annotation SummarizationSetBy = Automatic
+
+	column poblacion
+		dataType: int64
+		formatString: 0
+		lineageTag: 85b5e838-a897-449e-a443-a9f852a79229
+		summarizeBy: none
+		sourceColumn: poblacion
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_zona = m
+		mode: import
+		source =
+				let
+				  Origen = Csv.Document(File.Contents("C:\Users\marv2\OneDrive\Documentos\GitHub\caso1-movilidad-zmg\powerbi\inputs\dim_zona.csv"), [Delimiter = ",", Columns = 3, QuoteStyle = QuoteStyle.None]),
+				  #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				  #"Tipo de columna cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos", {{"zona", type text}, {"id_zona", Int64.Type}, {"poblacion", Int64.Type}}, "es")
+				in
+				  #"Tipo de columna cambiado"
+
+	annotation PBI_ResultType = Table
+

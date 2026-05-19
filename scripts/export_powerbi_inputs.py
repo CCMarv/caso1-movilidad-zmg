@@ -31,7 +31,7 @@ def main() -> None:
         "2. Load `dim_tiempo.csv`.\n"
         "3. Load `fct_incidentes.csv`.\n"
         "4. Create 1:N relationships from dimensions to facts.\n"
-        "5. Add DAX measures from `powerbi/dax_measures.md`.\n",
+        "5. Add DAX measures from `powerbi/dax_medidas.html` (open in browser, copy each measure with its button).\n",
         encoding="utf-8",
     )
 

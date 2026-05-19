@@ -1,0 +1,13 @@
+relationship ece447a2-b6e2-4e2c-b48e-f5a0e06608e9
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dim_tiempo.fecha
+	toColumn: LocalDateTable_3f0f62ca-2a95-42ea-affc-dd9dddad31d4.Date
+
+relationship 2455ccf9-4ed6-7699-1411-2066d0509218
+	fromColumn: Fct_Incidentes.zona
+	toColumn: dim_zona.zona
+
+relationship a75e2295-981c-6b09-a7e5-8b360e6cb1b6
+	fromColumn: Fct_Incidentes.fecha
+	toColumn: dim_tiempo.fecha
+

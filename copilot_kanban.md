@@ -23,9 +23,9 @@ Estado real actual de cada tarjeta según los artefactos presentes en el reposit
 | 3 | F3-04 | Completada | `docs/anomaly_report.md` ya registra reglas, hallazgos y trazabilidad de limpieza para la corrida EDA. |
 | 4 | F4-01 | Pendiente | `powerbi/README_PBIP.md` documenta el flujo oficial Save As Project; pendiente que el ejecutor materialice `Caso1.pbip` desde Power BI Desktop con los CSV de `powerbi/inputs/`. Esqueleto previo (commits c98d587/51a2823/6dad468) fue removido por violar el esquema PBIP de Microsoft. |
 | 4 | F4-02 | Completada | `powerbi/relaciones_modelo.md` define relaciones 1:N, dirección de filtro y validaciones. |
-| 4 | F4-03 | Completada | `powerbi/dax_measures.md` ya incluye medidas DAX del bloque 1 y 2. |
-| 4 | F4-04 | Completada | `powerbi/dax_measures.md` ya incluye medidas DAX del bloque 3, 4 y 5. |
-| 4 | F4-05 | Completada | `powerbi/dax_measures.md` ya incluye medidas DAX del bloque 6 y 7. |
+| 4 | F4-03 | Completada | `powerbi/dax_medidas.html` ya incluye medidas DAX del bloque 1 y 2 (recuadros con botón Copiar). |
+| 4 | F4-04 | Completada | `powerbi/dax_medidas.html` ya incluye medidas DAX del bloque 3, 4 y 5 (recuadros con botón Copiar). |
+| 4 | F4-05 | Completada | `powerbi/dax_medidas.html` ya incluye medidas DAX del bloque 6 y 7 (recuadros con botón Copiar). |
 | 4 | F4-06 | En progreso | `powerbi/pagina_1_diagnostico_zmg.md` define el diseño; pendiente implementación visual en `.pbix`. |
 | 4 | F4-07 | En progreso | `powerbi/pagina_2_patrones_operativos.md` define el diseño; pendiente implementación visual en `.pbix`. |
 | 4 | F4-08 | En progreso | `powerbi/pagina_3_recomendacion.md` define el diseño; pendiente implementación visual en `.pbix`. |
