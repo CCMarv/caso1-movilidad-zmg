@@ -19,7 +19,7 @@ Estado real actual de cada tarjeta según los artefactos presentes en el reposit
 | 2 | F2-06 | Completada | `docs/datasheet.md` ya contextualiza motivación, preprocesamiento, sesgos y limitaciones del dataset. |
 | 3 | F3-01 | Completada | `notebooks/02_eda.ipynb` ya existe con pipeline EDA y evidencia de outputs en celdas. |
 | 3 | F3-02 | Completada | `outputs/figuras_eda/` ya contiene `01_hist_hora.png`, `02_kde_severidad.png`, `03_clima_falla.png` y `04_heatmap_zona_hora.png`. |
-| 3 | F3-03 | Pendiente | `outputs/tablas_kpi/` solo contiene `.gitkeep`. |
+| 3 | F3-03 | Completada | `outputs/tablas_kpi/` ya contiene `puntos_criticos_semaforos.csv` y `asociacion_clima.csv` exportados desde EDA. |
 | 3 | F3-04 | Pendiente | No existe `docs/anomaly_report.md`. |
 | 4 | F4-01 | Pendiente | `powerbi/` solo contiene `.gitkeep`; no hay modelo ni `.pbix`. |
 | 4 | F4-02 | Pendiente | No hay artefacto de relaciones del modelo de datos. |

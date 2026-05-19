@@ -1,0 +1,7 @@
+id_reporte,fecha,zona,tipo_incidente,retraso_min,latitud,longitud
+97,2026-04-16,Tlaquepaque,Semaforo descompuesto,119,20.677977,-103.281724
+206,2026-04-09,Tlaquepaque,Semaforo descompuesto,120,20.71069,-103.314414
+228,2026-04-26,Tlaquepaque,Semaforo descompuesto,118,20.626064,-103.296575
+338,2026-04-21,Centro,Semaforo descompuesto,120,20.675151,-103.282426
+475,2026-04-26,Tlaquepaque,Semaforo descompuesto,115,20.655893,-103.344936
+499,2026-04-09,Tlaquepaque,Semaforo descompuesto,119,20.686145,-103.379285
