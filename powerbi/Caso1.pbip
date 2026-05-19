@@ -3,10 +3,14 @@
   "version": "1.0",
   "artifacts": [
     {
-      "path": "Caso1.Report/definition.pbir"
+      "report": {
+        "path": "Caso1.Report/definition.pbir"
+      }
     },
     {
-      "path": "Caso1.SemanticModel/definition.pbism"
+      "semanticModel": {
+        "path": "Caso1.SemanticModel/definition.pbism"
+      }
     }
   ]
 }
