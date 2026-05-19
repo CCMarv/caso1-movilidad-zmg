@@ -88,6 +88,7 @@ Cada tarjeta se documenta así:
 - **Depende de**: F2-01
 - **Entregable**: script de limpieza y materialización curada
 - **Criterio de salida**: se genera la tabla de hechos y el esquema estrella curado.
+- **Estado**: COMPLETADO
 
 ### F2-03 · Implementar `src/kpi.py` — cálculo de KPIs
 - **Tipo**: PROGRAMACIÓN
