@@ -21,6 +21,8 @@
 
 Con base en 500 incidentes de abril de 2026, se observó que 75.8 % de los registros superan 30 minutos de retraso. El análisis identificó un patrón concentrado por tipo de incidente: el cluster Dinámico presenta una media 9.5 minutos mayor que el cluster Pasivo. También se observó que los tipos dinámicos representan 263 incidentes (52.6 % del total), lo que sustenta una priorización operativa focalizada. Como decisión de diseño, el dashboard organiza la evidencia en tres páginas (diagnóstico, patrones y recomendación) y convierte la propuesta en una cartera de cinco paquetes para los 235 km SIGA. La utilidad práctica es priorizar acciones de gestión con trazabilidad explícita de métricas y límites del dato. El estado de reproducibilidad del cierre reporta 22/22 MATCH.
 
+El umbral de 30 minutos se usa como referencia operativa del caso para el seguimiento de retraso y comparación con metas de mejora en el marco PIMUS.
+
 ---
 
 ## 3. Introducción
@@ -77,6 +79,10 @@ Se aplicó pipeline reproducible con datos crudos inmutables y salida curada en 
 
 No se alteraron las cifras protegidas del EDA en esta reescritura. Tampoco se modificó el pipeline hasheado ni artefactos verificados por `scripts/_reproducibility_check.py`.
 
+Como marco operativo de preparación se siguió el principio de datos ordenados de Wickham (2014) y la documentación de dataset se mantuvo en formato datasheet (Gebru et al., 2018).
+
+En este contexto, 22/22 MATCH significa que los 22 chequeos de reproducibilidad definidos para el cierre devolvieron coincidencia exacta entre artefactos esperados y artefactos observados.
+
 ---
 
 ## 9. Diseño del dashboard
@@ -87,13 +93,15 @@ La Gran Idea C3 se mantiene: cluster Dinámico/Pasivo + cartera de cinco paquete
 
 Las mejoras que en versiones previas se documentaron como ajustes tardíos (IC 95 %, marcadores cuadrados y panel informativo `(i)`) quedan integradas aquí como parte del diseño final y no como parche post-cierre.
 
+La selección de codificación sigue una mención única de Munzner (2014) para tareas y Cleveland & McGill (1984) para precisión perceptual; la estructura narrativa de páginas retoma el esquema de Knaflic (2015).
+
 ---
 
 ## 10. Interacción y accesibilidad
 
 Se tradujeron principios de accesibilidad a decisiones concretas del producto:
 
-- **Perceptible:** contraste calculado en tres pares texto/fondo: **4.83:1** (anotaciones), **15.9:1** (texto principal), **7.1:1** (texto secundario), con umbral WCAG AA de 4.5:1 para texto regular. Referencia documental: `docs/dashboard_descripcion.md` §15.3 (línea 812).
+- **Perceptible:** contraste calculado en tres pares texto/fondo: **4.83:1** (anotaciones), **15.9:1** (texto principal), **7.1:1** (texto secundario), con umbral WCAG AA de 4.5:1 para texto regular (W3C, 2018). Referencia documental: `docs/dashboard_descripcion.md` §15.3 (ancla principal; en la versión auditada corresponde a la línea 812).
 - **Operable:** navegación por teclado verificada con atajos 1/2/3 y flechas en el HTML (líneas 1200–1205 de la documentación de dashboard).
 - **Comprensible:** anotaciones causales y panel `(i)` para explicar lectura de visuales y límites de interpretación.
 - **Robusto:** no dependencia exclusiva del color en mapa P1; se combinan forma (cuadrado/círculo), posición y color.
@@ -133,7 +141,13 @@ Como resultado de la validación se aplicaron ajustes de legibilidad, jerarquía
 
 El alcance temporal es de un mes (abril 2026), por lo que no se sostiene inferencia estacional o interanual. El dataset mantiene sesgo potencial de reporte (fuentes ciudadanas y operativas) y no incorpora cinco familias de datos ausentes para análisis causal completo (aforos vehiculares, intensidad de lluvia, tiempos semafóricos instrumentados, obra pública detallada y tiempos de respuesta en sitio).
 
-También se declara: cobertura geográfica resumida en cuatro zonas de decisión, rezago potencial entre incidente real y registro reportado, y muestra de validación n=6 como no inferencial. En métricas técnicas, Lie Factor se reporta con checklist estructurado (ver `powerbi/checklist_data_ink_lie_factor.md`), la verificación de contraste a 200 % de zoom queda pendiente manual y no existe medición formal instrumentada de latencia.
+Se declaran además las siguientes limitaciones:
+- Cobertura geográfica resumida en cuatro zonas de decisión.
+- Rezago potencial entre incidente real y registro reportado.
+- Validación con n=6 como muestra reducida no inferencial.
+- **Lie Factor = 1.0** por inspección estructurada en cuatro visuales cuantitativos (ejes desde 0, sin truncamiento, sin 3D y sin codificar magnitud por tamaño de radio; criterio de Tufte (2001); ver `powerbi/checklist_data_ink_lie_factor.md`).
+- Verificación de contraste a 200 % de zoom pendiente manual.
+- Ausencia de medición formal instrumentada de latencia.
 
 La latencia <100 ms se comunica como objetivo de diseño (datos embebidos en el mismo HTML y respuesta percibida como inmediata), no como métrica empírica formal. El ahorro de 3,419 minutos se mantiene como proxy de orden de magnitud, no como impacto causal realizado.
 
@@ -143,21 +157,21 @@ La latencia <100 ms se comunica como objetivo de diseño (datos embebidos en el 
 
 **Qué aportó el análisis.** Entregó una lectura concentrada y trazable del retraso operativo en ZMG con evidencia verificable del EDA.  
 **Qué decisión facilita.** Permite priorizar cartera de cinco paquetes en 235 km SIGA según patrón Dinámico/Pasivo y carga observada.  
-**Qué queda pendiente.** Medición formal de latencia, verificación completa de accesibilidad en zoom 200 %, y ampliación temporal/multifuente para robustecer inferencia.
+**Qué queda pendiente.** Medición formal de latencia, verificación completa de accesibilidad en zoom 200 %, y ampliación temporal/multifuente para robustecer inferencia, en línea con la cautela interpretativa recomendada por Cairo (2016) y prácticas de trazabilidad del The Turing Way Community (2022).
 
 ---
 
 ## 15. Referencias
 
 Cairo, A. (2016). *The truthful art: Data, charts, and maps for communication*. New Riders.  
-Cleveland, W. S., & McGill, R. (1984). Graphical perception. *JASA*.  
-Gebru, T., et al. (2018). *Datasheets for datasets*. arXiv.  
+Cleveland, W. S., & McGill, R. (1984). Graphical perception: Theory, experimentation, and application to the development of graphical methods. *Journal of the American Statistical Association, 79*(387), 531–554. https://doi.org/10.2307/2288400  
+Gebru, T., Morgenstern, J., Vecchione, B., Vaughan, J. W., Wallach, H., Daumé III, H., & Crawford, K. (2018). *Datasheets for datasets*. arXiv. https://arxiv.org/abs/1803.09010  
 Knaflic, C. N. (2015). *Storytelling with data*. Wiley.  
 Munzner, T. (2014). *Visualization analysis and design*. CRC Press.  
 The Turing Way Community. (2022). *The Turing Way*. Zenodo.  
 Tufte, E. R. (2001). *The visual display of quantitative information* (2nd ed.). Graphics Press.  
 W3C. (2018). *Web Content Accessibility Guidelines (WCAG) 2.1*.  
-Wickham, H. (2014). Tidy data. *Journal of Statistical Software*.
+Wickham, H. (2014). Tidy data. *Journal of Statistical Software, 59*(10). https://doi.org/10.18637/jss.v059.i10
 
 ---
 
