@@ -1,6 +1,6 @@
 # Caso 1 — Movilidad en la Zona Metropolitana de Guadalajara
 
-Proyecto de análisis de incidentes viales de la Zona Metropolitana de Guadalajara (ZMG) para abril de 2026. Integra un pipeline de preparación de datos en Python, análisis exploratorio, productos geográficos, documentación metodológica y un proyecto de Power BI para diagnóstico y priorización operativa.
+Proyecto de análisis de incidentes viales de la Zona Metropolitana de Guadalajara (ZMG) para abril de 2026. Integra un pipeline de preparación de datos en Python, análisis exploratorio, productos geográficos, documentación metodológica y un dashboard navegable en HTML. La implementación visual en Power BI está diferida: el repositorio conserva sus especificaciones y artefactos de trabajo, pero no un informe Power BI terminado.
 
 El conjunto de datos documentado contiene 500 reportes. La unidad de análisis es el incidente vial; entre sus variables están la fecha y hora, zona, tipo y severidad del incidente, retraso, coordenadas y clima. Consulta la [ficha del conjunto de datos](docs/datasheet.md), el [diccionario de variables](docs/codebook.md) y el [informe técnico](docs/informe_narrativo_tecnico.md) para conocer definiciones, criterios y limitaciones.
 
@@ -14,7 +14,8 @@ El conjunto de datos documentado contiene 500 reportes. La unidad de análisis e
 │   └── geo/                 # Capa GeoJSON derivada de los incidentes
 ├── docs/                    # Informes, metodología, resultados y guías
 │   ├── descriptive/         # Documentación narrativa/descriptiva
-│   └── reporte_final/       # Informe final dividido por capítulos
+│   ├── reporte_final/       # Informe final dividido por capítulos
+│   └── dashboard_mockup.html # Dashboard navegable de esta iteración
 ├── notebooks/
 │   ├── 01_wrangling.ipynb   # Ejecución y revisión de la limpieza
 │   └── 02_eda.ipynb         # Análisis exploratorio y exportación de resultados
@@ -22,9 +23,9 @@ El conjunto de datos documentado contiene 500 reportes. La unidad de análisis e
 │   ├── figuras_eda/         # Gráficas estáticas del análisis
 │   └── tablas_kpi/          # Tablas de apoyo y KPI en CSV
 ├── powerbi/
-│   ├── Caso1.pbip           # Punto de entrada del proyecto Power BI
-│   ├── Caso1.Report/        # Definición del informe y sus páginas
-│   ├── Caso1.SemanticModel/ # Tablas, relaciones y medidas DAX
+│   ├── Caso1.pbip           # Artefacto de trabajo; informe visual pendiente
+│   ├── Caso1.Report/        # Actualmente contiene una página sin visuales
+│   ├── Caso1.SemanticModel/ # Definiciones de tablas, relaciones y medidas
 │   └── inputs/              # CSV de entrada para el modelo
 ├── scripts/                 # Comandos de ejecución del pipeline
 ├── src/                     # Funciones reutilizables de limpieza y KPI
@@ -44,18 +45,19 @@ El conjunto de datos documentado contiene 500 reportes. La unidad de análisis e
 - **`scripts/`** contiene los ejecutables para repetir la limpieza, generar la capa y mapa geográficos, y exportar las tablas curadas para Power BI.
 - **`notebooks/`** documenta la ejecución interactiva del wrangling y el análisis exploratorio. El notebook EDA produce distribuciones temporales y por severidad, análisis de clima e infraestructura, una matriz zona-hora, tablas KPI y sus archivos de salida.
 
-### Análisis, documentación y Power BI
+### Dashboard, análisis y documentación
 
 - **`outputs/figuras_eda/`** reúne las figuras exploratorias, incluido el mapa estático; **`outputs/tablas_kpi/`** conserva `puntos_criticos_semaforos.csv` y `asociacion_clima.csv`. Son resultados generados a partir de las tablas curadas.
-- **`powerbi/Caso1.pbip`** abre el proyecto en Power BI Desktop. El informe y el modelo semántico están separados en `Caso1.Report/` y `Caso1.SemanticModel/`; el modelo define las tablas de incidentes, tiempo y zona, sus relaciones y medidas DAX.
-- **`powerbi/inputs/`** contiene las versiones CSV de las tres tablas curadas. `import_manifest.md` explica el orden de importación; `README_PBIP.md` describe el flujo de trabajo de Power BI.
+- **`docs/dashboard_mockup.html`** es el dashboard que se puede recorrer en esta iteración: presenta tres vistas (diagnóstico, patrones operativos y recomendación) con navegación por pestañas y gráficas. Sus valores y datos están incrustados en el propio HTML; no se conectan automáticamente con los Parquet, CSV ni con una base de datos. Para verlo, abre el archivo en un navegador; no requiere ejecutar el pipeline ni Power BI. Chart.js se carga desde jsDelivr, por lo que las gráficas necesitan conexión a Internet.
+- **`powerbi/Caso1.pbip` y `powerbi/Caso1.SemanticModel/`** son artefactos de trabajo, no el dashboard terminado de esta iteración. Aunque hay definiciones de tablas, relaciones y medidas DAX, la implementación visual en Power BI sigue pendiente: el informe actual solo contiene una página vacía y el seguimiento del proyecto marca la materialización y las páginas como pendientes/en progreso. Las consultas de las tablas también deberán adaptarse al entorno donde se abra el proyecto.
+- **`powerbi/inputs/`** contiene exportaciones CSV que preparan una posible carga futura en Power BI. `import_manifest.md` explica el orden de importación; `README_PBIP.md` documenta el flujo previsto para completar el proyecto en Power BI Desktop.
 - **`powerbi/*.md` y `powerbi/dax_medidas.html`** documentan el modelo estrella, relaciones, medidas, diseño de páginas, decisiones visuales y auditoría del dashboard.
 - **`docs/`** concentra la ficha y el diccionario de datos, reportes, resultados del EDA, criterios de calidad, recomendaciones y documentación metodológica. El informe final también está organizado por capítulos en `docs/reporte_final/`; `docs/descriptive/` contiene materiales en formato descriptivo.
 - **`INDEX.md`** facilita la navegación por documentos. `plan.md` y `copilot_kanban.md` registran el plan y el seguimiento del trabajo.
 
 ## Flujo de trabajo
 
-El flujo reproducible principal transforma la fuente una vez y reutiliza sus tablas curadas en los análisis y en Power BI:
+El pipeline de datos produce tablas curadas para análisis y exportación. El dashboard HTML actual es una pieza separada: muestra datos incrustados y no se actualiza al volver a ejecutar el pipeline.
 
 ```text
 data/raw/*.xlsx
@@ -64,7 +66,9 @@ data/raw/*.xlsx
 scripts/run_wrangling.py ──► data/curated/*.parquet
       ├── scripts/run_geo.py ──► data/geo/*.geojson + outputs/figuras_eda/05_mapa_zmg.png
       ├── notebooks/02_eda.ipynb ──► outputs/figuras_eda/ + outputs/tablas_kpi/
-      └── scripts/export_powerbi_inputs.py ──► powerbi/inputs/*.csv
+      └── scripts/export_powerbi_inputs.py ──► powerbi/inputs/*.csv (insumos para Power BI futuro)
+
+docs/dashboard_mockup.html ──► dashboard navegable con datos incrustados (no conectado al pipeline)
 ```
 
 1. **Preparar el entorno.** Se requiere Python y las dependencias de `requirements.txt`. Desde la raíz:
@@ -97,15 +101,15 @@ scripts/run_wrangling.py ──► data/curated/*.parquet
 
 4. **Repetir el análisis exploratorio (opcional).** Abre y ejecuta `notebooks/02_eda.ipynb` desde Jupyter. El notebook lee `data/curated/` y guarda figuras en `outputs/figuras_eda/` y tablas KPI en `outputs/tablas_kpi/`. Para volver a crear las tablas curadas interactivamente, `notebooks/01_wrangling.ipynb` ejecuta la misma lógica del módulo `src.clean`.
 
-5. **Actualizar los datos para Power BI.** Después del wrangling, ejecuta:
+5. **Consultar el dashboard de esta iteración.** Abre `docs/dashboard_mockup.html` directamente en un navegador. Las pestañas permiten cambiar entre diagnóstico, patrones operativos y recomendación. El dashboard usa datos codificados en el HTML y no refleja cambios en las tablas curadas; para actualizar sus cifras hay que modificar/regenerar el archivo. Las gráficas dependen de Chart.js cargado desde jsDelivr, así que requieren conexión a Internet.
+
+6. **Preparar datos para el trabajo futuro en Power BI (opcional).** Después del wrangling, ejecuta:
 
    ```bash
    python scripts/export_powerbi_inputs.py
    ```
 
-   El comando vuelve a generar los CSV en `powerbi/inputs/` y el manifiesto de importación. Los CSV son una exportación de las tablas Parquet, no una fuente independiente.
-
-6. **Abrir el dashboard.** Abre `powerbi/Caso1.pbip` en Power BI Desktop. Para reconstruir o modificar el informe, consulta `powerbi/README_PBIP.md` y las especificaciones de páginas y modelo dentro de `powerbi/`.
+   El comando vuelve a generar los CSV en `powerbi/inputs/` y el manifiesto de importación. Los CSV son una exportación de las tablas Parquet, no una fuente independiente; no son necesarios para abrir el dashboard HTML. La construcción del informe Power BI sigue pendiente y está documentada en `powerbi/README_PBIP.md` y las especificaciones del directorio `powerbi/`.
 
 ## Dependencias
 
